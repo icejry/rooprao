@@ -1,0 +1,1 @@
+(function(){"use strict";self.onmessage=async({data:{image:s,mime:e}})=>{try{const t=new OffscreenCanvas(s.width,s.height);t.getContext("2d").drawImage(s,0,0);const a=await t.convertToBlob({type:e,quality:.95});self.postMessage(a)}catch{self.postMessage(null)}finally{s.close()}}})();

@@ -1,0 +1,9 @@
+:root{--porcelain:#FCFAF8;--soft-blush:#F4E5E8;--rose-milk:#DAB6C0;--dusty-rose:#B58A96;--berry:#794554;--ink:#30272B;}
+@font-face{font-family:"LINE Seed Sans EN";font-weight:400;font-style:normal;font-display:swap;src:url("./fonts/line-en-400.woff2") format("woff2");}
+@font-face{font-family:"LINE Seed Sans EN";font-weight:700;font-style:normal;font-display:swap;src:url("./fonts/line-en-700.woff2") format("woff2");}
+@font-face{font-family:"LINE Seed Sans TH";font-weight:400;font-style:normal;font-display:swap;src:url("./fonts/line-th-400.woff2") format("woff2");}
+@font-face{font-family:"LINE Seed Sans TH";font-weight:700;font-style:normal;font-display:swap;src:url("./fonts/line-th-700.woff2") format("woff2");}
+@font-face{font-family:"Noto Serif Thai";font-weight:100 900;font-style:normal;font-display:swap;src:url("./fonts/noto-serif-thai-thai-wght-normal.woff2") format("woff2");unicode-range:U+0E00-0E7F;}
+@font-face{font-family:"Noto Serif Thai";font-weight:100 900;font-style:normal;font-display:swap;src:url("./fonts/noto-serif-thai-latin-wght-normal.woff2") format("woff2");unicode-range:U+0000-00FF,U+2000-206F;}
+@font-face{font-family:"Cormorant Garamond";font-weight:300 700;font-style:normal;font-display:swap;src:url("./fonts/cormorant-garamond-latin-wght-normal.woff2") format("woff2");}
+@font-face{font-family:"Cormorant Garamond";font-weight:300 700;font-style:italic;font-display:swap;src:url("./fonts/cormorant-garamond-latin-wght-italic.woff2") format("woff2");}

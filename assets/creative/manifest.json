@@ -1,0 +1,6863 @@
+{
+ "collections": [
+  [
+   "Coquette",
+   "โบผูกใจ"
+  ],
+  [
+   "Korean cute",
+   "เกาหลี"
+  ],
+  [
+   "Romance",
+   "โรแมนติก"
+  ],
+  [
+   "Vintage film",
+   "ฟิล์ม"
+  ],
+  [
+   "Scrapbook",
+   "สมุดบันทึก"
+  ],
+  [
+   "Editorial",
+   "แฟชั่น"
+  ],
+  [
+   "Pearl & lace",
+   "ไข่มุกและลูกไม้"
+  ],
+  [
+   "Botanical",
+   "ดอกไม้"
+  ],
+  [
+   "Minimal",
+   "เรียบง่าย"
+  ],
+  [
+   "Retro",
+   "เรโทร"
+  ],
+  [
+   "Anniversary",
+   "วันครบรอบ"
+  ],
+  [
+   "Birthday",
+   "วันเกิด"
+  ],
+  [
+   "Friendship",
+   "เพื่อน"
+  ],
+  [
+   "Seasonal",
+   "เทศกาล"
+  ],
+  [
+   "Picnic",
+   "ปิกนิก"
+  ]
+ ],
+ "fonts": [
+  {
+   "name": "IBM Plex Sans Thai",
+   "license": "SIL OFL 1.1",
+   "notice": "licenses/ibm-plex-sans-thai.txt",
+   "scripts": [
+    "Thai",
+    "Latin"
+   ]
+  },
+  {
+   "name": "Noto Sans Thai",
+   "license": "SIL OFL 1.1",
+   "notice": "licenses/noto-sans-thai.txt",
+   "scripts": [
+    "Thai",
+    "Latin"
+   ]
+  },
+  {
+   "name": "DM Serif Display",
+   "license": "SIL OFL 1.1",
+   "notice": "licenses/dm-serif-display.txt",
+   "scripts": [
+    "Latin"
+   ]
+  },
+  {
+   "name": "Caveat",
+   "license": "SIL OFL 1.1",
+   "notice": "licenses/caveat.txt",
+   "scripts": [
+    "Latin"
+   ]
+  },
+  {
+   "name": "Mali",
+   "license": "SIL OFL 1.1",
+   "notice": "licenses/mali.txt",
+   "scripts": [
+    "Thai",
+    "Latin"
+   ]
+  },
+  {
+   "name": "Kanit",
+   "license": "SIL OFL 1.1",
+   "notice": "licenses/kanit.txt",
+   "scripts": [
+    "Thai",
+    "Latin"
+   ]
+  },
+  {
+   "name": "Mitr",
+   "license": "SIL OFL 1.1",
+   "notice": "licenses/mitr.txt",
+   "scripts": [
+    "Thai",
+    "Latin"
+   ]
+  },
+  {
+   "name": "Charm",
+   "license": "SIL OFL 1.1",
+   "notice": "licenses/charm.txt",
+   "scripts": [
+    "Thai",
+    "Latin"
+   ]
+  },
+  {
+   "name": "Chakra Petch",
+   "license": "SIL OFL 1.1",
+   "notice": "licenses/chakra-petch.txt",
+   "scripts": [
+    "Thai",
+    "Latin"
+   ]
+  },
+  {
+   "name": "Pridi",
+   "license": "SIL OFL 1.1",
+   "notice": "licenses/pridi.txt",
+   "scripts": [
+    "Thai",
+    "Latin"
+   ]
+  },
+  {
+   "name": "Playfair Display",
+   "license": "SIL OFL 1.1",
+   "notice": "licenses/playfair-display.txt",
+   "scripts": [
+    "Latin"
+   ]
+  },
+  {
+   "name": "Space Mono",
+   "license": "SIL OFL 1.1",
+   "notice": "licenses/space-mono.txt",
+   "scripts": [
+    "Latin"
+   ]
+  }
+ ],
+ "items": [
+  {
+   "id": "sticker-0",
+   "kind": "sticker",
+   "category": 0,
+   "names": [
+    "bow · Cutout",
+    "โบ · ไดคัต"
+   ],
+   "keywords": [
+    "bow · Cutout",
+    "โบ · ไดคัต",
+    "Coquette",
+    "โบผูกใจ"
+   ],
+   "thumbnail": "sticker-0.svg",
+   "license": "Original project artwork",
+   "file": "sticker-0.svg"
+  },
+  {
+   "id": "sticker-1",
+   "kind": "sticker",
+   "category": 0,
+   "names": [
+    "bow · Seal",
+    "โบ · ตราประทับ"
+   ],
+   "keywords": [
+    "bow · Seal",
+    "โบ · ตราประทับ",
+    "Coquette",
+    "โบผูกใจ"
+   ],
+   "thumbnail": "sticker-1.svg",
+   "license": "Original project artwork",
+   "file": "sticker-1.svg"
+  },
+  {
+   "id": "sticker-2",
+   "kind": "sticker",
+   "category": 0,
+   "names": [
+    "bow · Washi",
+    "โบ · เทป"
+   ],
+   "keywords": [
+    "bow · Washi",
+    "โบ · เทป",
+    "Coquette",
+    "โบผูกใจ"
+   ],
+   "thumbnail": "sticker-2.svg",
+   "license": "Original project artwork",
+   "file": "sticker-2.svg"
+  },
+  {
+   "id": "sticker-3",
+   "kind": "sticker",
+   "category": 0,
+   "names": [
+    "bow · Postage",
+    "โบ · แสตมป์"
+   ],
+   "keywords": [
+    "bow · Postage",
+    "โบ · แสตมป์",
+    "Coquette",
+    "โบผูกใจ"
+   ],
+   "thumbnail": "sticker-3.svg",
+   "license": "Original project artwork",
+   "file": "sticker-3.svg"
+  },
+  {
+   "id": "sticker-4",
+   "kind": "sticker",
+   "category": 0,
+   "names": [
+    "bow · Duo",
+    "โบ · คู่"
+   ],
+   "keywords": [
+    "bow · Duo",
+    "โบ · คู่",
+    "Coquette",
+    "โบผูกใจ"
+   ],
+   "thumbnail": "sticker-4.svg",
+   "license": "Original project artwork",
+   "file": "sticker-4.svg"
+  },
+  {
+   "id": "sticker-5",
+   "kind": "sticker",
+   "category": 0,
+   "names": [
+    "heart · Cutout",
+    "หัวใจ · ไดคัต"
+   ],
+   "keywords": [
+    "heart · Cutout",
+    "หัวใจ · ไดคัต",
+    "Coquette",
+    "โบผูกใจ"
+   ],
+   "thumbnail": "sticker-5.svg",
+   "license": "Original project artwork",
+   "file": "sticker-5.svg"
+  },
+  {
+   "id": "sticker-6",
+   "kind": "sticker",
+   "category": 0,
+   "names": [
+    "heart · Seal",
+    "หัวใจ · ตราประทับ"
+   ],
+   "keywords": [
+    "heart · Seal",
+    "หัวใจ · ตราประทับ",
+    "Coquette",
+    "โบผูกใจ"
+   ],
+   "thumbnail": "sticker-6.svg",
+   "license": "Original project artwork",
+   "file": "sticker-6.svg"
+  },
+  {
+   "id": "sticker-7",
+   "kind": "sticker",
+   "category": 0,
+   "names": [
+    "heart · Washi",
+    "หัวใจ · เทป"
+   ],
+   "keywords": [
+    "heart · Washi",
+    "หัวใจ · เทป",
+    "Coquette",
+    "โบผูกใจ"
+   ],
+   "thumbnail": "sticker-7.svg",
+   "license": "Original project artwork",
+   "file": "sticker-7.svg"
+  },
+  {
+   "id": "sticker-8",
+   "kind": "sticker",
+   "category": 0,
+   "names": [
+    "heart · Postage",
+    "หัวใจ · แสตมป์"
+   ],
+   "keywords": [
+    "heart · Postage",
+    "หัวใจ · แสตมป์",
+    "Coquette",
+    "โบผูกใจ"
+   ],
+   "thumbnail": "sticker-8.svg",
+   "license": "Original project artwork",
+   "file": "sticker-8.svg"
+  },
+  {
+   "id": "sticker-9",
+   "kind": "sticker",
+   "category": 0,
+   "names": [
+    "heart · Duo",
+    "หัวใจ · คู่"
+   ],
+   "keywords": [
+    "heart · Duo",
+    "หัวใจ · คู่",
+    "Coquette",
+    "โบผูกใจ"
+   ],
+   "thumbnail": "sticker-9.svg",
+   "license": "Original project artwork",
+   "file": "sticker-9.svg"
+  },
+  {
+   "id": "sticker-10",
+   "kind": "sticker",
+   "category": 0,
+   "names": [
+    "slipper · Cutout",
+    "รองเท้า · ไดคัต"
+   ],
+   "keywords": [
+    "slipper · Cutout",
+    "รองเท้า · ไดคัต",
+    "Coquette",
+    "โบผูกใจ"
+   ],
+   "thumbnail": "sticker-10.svg",
+   "license": "Original project artwork",
+   "file": "sticker-10.svg"
+  },
+  {
+   "id": "sticker-11",
+   "kind": "sticker",
+   "category": 0,
+   "names": [
+    "slipper · Seal",
+    "รองเท้า · ตราประทับ"
+   ],
+   "keywords": [
+    "slipper · Seal",
+    "รองเท้า · ตราประทับ",
+    "Coquette",
+    "โบผูกใจ"
+   ],
+   "thumbnail": "sticker-11.svg",
+   "license": "Original project artwork",
+   "file": "sticker-11.svg"
+  },
+  {
+   "id": "sticker-12",
+   "kind": "sticker",
+   "category": 0,
+   "names": [
+    "slipper · Washi",
+    "รองเท้า · เทป"
+   ],
+   "keywords": [
+    "slipper · Washi",
+    "รองเท้า · เทป",
+    "Coquette",
+    "โบผูกใจ"
+   ],
+   "thumbnail": "sticker-12.svg",
+   "license": "Original project artwork",
+   "file": "sticker-12.svg"
+  },
+  {
+   "id": "sticker-13",
+   "kind": "sticker",
+   "category": 0,
+   "names": [
+    "slipper · Postage",
+    "รองเท้า · แสตมป์"
+   ],
+   "keywords": [
+    "slipper · Postage",
+    "รองเท้า · แสตมป์",
+    "Coquette",
+    "โบผูกใจ"
+   ],
+   "thumbnail": "sticker-13.svg",
+   "license": "Original project artwork",
+   "file": "sticker-13.svg"
+  },
+  {
+   "id": "sticker-14",
+   "kind": "sticker",
+   "category": 0,
+   "names": [
+    "slipper · Duo",
+    "รองเท้า · คู่"
+   ],
+   "keywords": [
+    "slipper · Duo",
+    "รองเท้า · คู่",
+    "Coquette",
+    "โบผูกใจ"
+   ],
+   "thumbnail": "sticker-14.svg",
+   "license": "Original project artwork",
+   "file": "sticker-14.svg"
+  },
+  {
+   "id": "frame-0",
+   "kind": "frame",
+   "category": 0,
+   "names": [
+    "Coquette · Gilt",
+    "โบผูกใจ · เส้นคู่"
+   ],
+   "keywords": [
+    "Coquette · Gilt",
+    "โบผูกใจ · เส้นคู่",
+    "Coquette",
+    "โบผูกใจ"
+   ],
+   "thumbnail": "frame-0.svg",
+   "license": "Original project artwork",
+   "file": "frame-0.svg"
+  },
+  {
+   "id": "frame-1",
+   "kind": "frame",
+   "category": 0,
+   "names": [
+    "Coquette · Pearls",
+    "โบผูกใจ · ไข่มุก"
+   ],
+   "keywords": [
+    "Coquette · Pearls",
+    "โบผูกใจ · ไข่มุก",
+    "Coquette",
+    "โบผูกใจ"
+   ],
+   "thumbnail": "frame-1.svg",
+   "license": "Original project artwork",
+   "file": "frame-1.svg"
+  },
+  {
+   "id": "frame-2",
+   "kind": "frame",
+   "category": 0,
+   "names": [
+    "Coquette · Garland",
+    "โบผูกใจ · พวงมาลัย"
+   ],
+   "keywords": [
+    "Coquette · Garland",
+    "โบผูกใจ · พวงมาลัย",
+    "Coquette",
+    "โบผูกใจ"
+   ],
+   "thumbnail": "frame-2.svg",
+   "license": "Original project artwork",
+   "file": "frame-2.svg"
+  },
+  {
+   "id": "frame-3",
+   "kind": "frame",
+   "category": 0,
+   "names": [
+    "Coquette · Cinema",
+    "โบผูกใจ · ฟิล์ม"
+   ],
+   "keywords": [
+    "Coquette · Cinema",
+    "โบผูกใจ · ฟิล์ม",
+    "Coquette",
+    "โบผูกใจ"
+   ],
+   "thumbnail": "frame-3.svg",
+   "license": "Original project artwork",
+   "file": "frame-3.svg"
+  },
+  {
+   "id": "paper-0",
+   "kind": "paper",
+   "category": 0,
+   "names": [
+    "Coquette · Gingham",
+    "โบผูกใจ · ลายตาราง"
+   ],
+   "keywords": [
+    "Coquette · Gingham",
+    "โบผูกใจ · ลายตาราง",
+    "Coquette",
+    "โบผูกใจ"
+   ],
+   "thumbnail": "paper-0.svg",
+   "license": "Original project artwork",
+   "file": "paper-0.svg"
+  },
+  {
+   "id": "style-0",
+   "kind": "style",
+   "category": 0,
+   "names": [
+    "Coquette album",
+    "โบผูกใจ อัลบั้ม"
+   ],
+   "keywords": [
+    "Coquette album",
+    "โบผูกใจ อัลบั้ม",
+    "Coquette",
+    "โบผูกใจ"
+   ],
+   "thumbnail": "style-0.webp",
+   "license": "Original project artwork",
+   "frame": 0,
+   "paper": 0,
+   "sticker": 0,
+   "layout": "grid",
+   "ink": "#aa4d63",
+   "tone": "#f6d1d7",
+   "file": "style-0.svg"
+  },
+  {
+   "id": "paper-1",
+   "kind": "paper",
+   "category": 0,
+   "names": [
+    "Coquette · Motif",
+    "โบผูกใจ · ลายพิมพ์"
+   ],
+   "keywords": [
+    "Coquette · Motif",
+    "โบผูกใจ · ลายพิมพ์",
+    "Coquette",
+    "โบผูกใจ"
+   ],
+   "thumbnail": "paper-1.svg",
+   "license": "Original project artwork",
+   "file": "paper-1.svg"
+  },
+  {
+   "id": "style-1",
+   "kind": "style",
+   "category": 0,
+   "names": [
+    "Coquette diary",
+    "โบผูกใจ ไดอารี"
+   ],
+   "keywords": [
+    "Coquette diary",
+    "โบผูกใจ ไดอารี",
+    "Coquette",
+    "โบผูกใจ"
+   ],
+   "thumbnail": "style-1.webp",
+   "license": "Original project artwork",
+   "frame": 1,
+   "paper": 1,
+   "sticker": 7,
+   "layout": "diary",
+   "ink": "#aa4d63",
+   "tone": "#f6d1d7",
+   "file": "style-1.svg"
+  },
+  {
+   "id": "sticker-15",
+   "kind": "sticker",
+   "category": 1,
+   "names": [
+    "cat · Cutout",
+    "แมว · ไดคัต"
+   ],
+   "keywords": [
+    "cat · Cutout",
+    "แมว · ไดคัต",
+    "Korean cute",
+    "เกาหลี"
+   ],
+   "thumbnail": "sticker-15.svg",
+   "license": "Original project artwork",
+   "file": "sticker-15.svg"
+  },
+  {
+   "id": "sticker-16",
+   "kind": "sticker",
+   "category": 1,
+   "names": [
+    "cat · Seal",
+    "แมว · ตราประทับ"
+   ],
+   "keywords": [
+    "cat · Seal",
+    "แมว · ตราประทับ",
+    "Korean cute",
+    "เกาหลี"
+   ],
+   "thumbnail": "sticker-16.svg",
+   "license": "Original project artwork",
+   "file": "sticker-16.svg"
+  },
+  {
+   "id": "sticker-17",
+   "kind": "sticker",
+   "category": 1,
+   "names": [
+    "cat · Washi",
+    "แมว · เทป"
+   ],
+   "keywords": [
+    "cat · Washi",
+    "แมว · เทป",
+    "Korean cute",
+    "เกาหลี"
+   ],
+   "thumbnail": "sticker-17.svg",
+   "license": "Original project artwork",
+   "file": "sticker-17.svg"
+  },
+  {
+   "id": "sticker-18",
+   "kind": "sticker",
+   "category": 1,
+   "names": [
+    "cat · Postage",
+    "แมว · แสตมป์"
+   ],
+   "keywords": [
+    "cat · Postage",
+    "แมว · แสตมป์",
+    "Korean cute",
+    "เกาหลี"
+   ],
+   "thumbnail": "sticker-18.svg",
+   "license": "Original project artwork",
+   "file": "sticker-18.svg"
+  },
+  {
+   "id": "sticker-19",
+   "kind": "sticker",
+   "category": 1,
+   "names": [
+    "cat · Duo",
+    "แมว · คู่"
+   ],
+   "keywords": [
+    "cat · Duo",
+    "แมว · คู่",
+    "Korean cute",
+    "เกาหลี"
+   ],
+   "thumbnail": "sticker-19.svg",
+   "license": "Original project artwork",
+   "file": "sticker-19.svg"
+  },
+  {
+   "id": "sticker-20",
+   "kind": "sticker",
+   "category": 1,
+   "names": [
+    "bunny · Cutout",
+    "กระต่าย · ไดคัต"
+   ],
+   "keywords": [
+    "bunny · Cutout",
+    "กระต่าย · ไดคัต",
+    "Korean cute",
+    "เกาหลี"
+   ],
+   "thumbnail": "sticker-20.svg",
+   "license": "Original project artwork",
+   "file": "sticker-20.svg"
+  },
+  {
+   "id": "sticker-21",
+   "kind": "sticker",
+   "category": 1,
+   "names": [
+    "bunny · Seal",
+    "กระต่าย · ตราประทับ"
+   ],
+   "keywords": [
+    "bunny · Seal",
+    "กระต่าย · ตราประทับ",
+    "Korean cute",
+    "เกาหลี"
+   ],
+   "thumbnail": "sticker-21.svg",
+   "license": "Original project artwork",
+   "file": "sticker-21.svg"
+  },
+  {
+   "id": "sticker-22",
+   "kind": "sticker",
+   "category": 1,
+   "names": [
+    "bunny · Washi",
+    "กระต่าย · เทป"
+   ],
+   "keywords": [
+    "bunny · Washi",
+    "กระต่าย · เทป",
+    "Korean cute",
+    "เกาหลี"
+   ],
+   "thumbnail": "sticker-22.svg",
+   "license": "Original project artwork",
+   "file": "sticker-22.svg"
+  },
+  {
+   "id": "sticker-23",
+   "kind": "sticker",
+   "category": 1,
+   "names": [
+    "bunny · Postage",
+    "กระต่าย · แสตมป์"
+   ],
+   "keywords": [
+    "bunny · Postage",
+    "กระต่าย · แสตมป์",
+    "Korean cute",
+    "เกาหลี"
+   ],
+   "thumbnail": "sticker-23.svg",
+   "license": "Original project artwork",
+   "file": "sticker-23.svg"
+  },
+  {
+   "id": "sticker-24",
+   "kind": "sticker",
+   "category": 1,
+   "names": [
+    "bunny · Duo",
+    "กระต่าย · คู่"
+   ],
+   "keywords": [
+    "bunny · Duo",
+    "กระต่าย · คู่",
+    "Korean cute",
+    "เกาหลี"
+   ],
+   "thumbnail": "sticker-24.svg",
+   "license": "Original project artwork",
+   "file": "sticker-24.svg"
+  },
+  {
+   "id": "sticker-25",
+   "kind": "sticker",
+   "category": 1,
+   "names": [
+    "bear · Cutout",
+    "หมี · ไดคัต"
+   ],
+   "keywords": [
+    "bear · Cutout",
+    "หมี · ไดคัต",
+    "Korean cute",
+    "เกาหลี"
+   ],
+   "thumbnail": "sticker-25.svg",
+   "license": "Original project artwork",
+   "file": "sticker-25.svg"
+  },
+  {
+   "id": "sticker-26",
+   "kind": "sticker",
+   "category": 1,
+   "names": [
+    "bear · Seal",
+    "หมี · ตราประทับ"
+   ],
+   "keywords": [
+    "bear · Seal",
+    "หมี · ตราประทับ",
+    "Korean cute",
+    "เกาหลี"
+   ],
+   "thumbnail": "sticker-26.svg",
+   "license": "Original project artwork",
+   "file": "sticker-26.svg"
+  },
+  {
+   "id": "sticker-27",
+   "kind": "sticker",
+   "category": 1,
+   "names": [
+    "bear · Washi",
+    "หมี · เทป"
+   ],
+   "keywords": [
+    "bear · Washi",
+    "หมี · เทป",
+    "Korean cute",
+    "เกาหลี"
+   ],
+   "thumbnail": "sticker-27.svg",
+   "license": "Original project artwork",
+   "file": "sticker-27.svg"
+  },
+  {
+   "id": "sticker-28",
+   "kind": "sticker",
+   "category": 1,
+   "names": [
+    "bear · Postage",
+    "หมี · แสตมป์"
+   ],
+   "keywords": [
+    "bear · Postage",
+    "หมี · แสตมป์",
+    "Korean cute",
+    "เกาหลี"
+   ],
+   "thumbnail": "sticker-28.svg",
+   "license": "Original project artwork",
+   "file": "sticker-28.svg"
+  },
+  {
+   "id": "sticker-29",
+   "kind": "sticker",
+   "category": 1,
+   "names": [
+    "bear · Duo",
+    "หมี · คู่"
+   ],
+   "keywords": [
+    "bear · Duo",
+    "หมี · คู่",
+    "Korean cute",
+    "เกาหลี"
+   ],
+   "thumbnail": "sticker-29.svg",
+   "license": "Original project artwork",
+   "file": "sticker-29.svg"
+  },
+  {
+   "id": "frame-4",
+   "kind": "frame",
+   "category": 1,
+   "names": [
+    "Korean cute · Gilt",
+    "เกาหลี · เส้นคู่"
+   ],
+   "keywords": [
+    "Korean cute · Gilt",
+    "เกาหลี · เส้นคู่",
+    "Korean cute",
+    "เกาหลี"
+   ],
+   "thumbnail": "frame-4.svg",
+   "license": "Original project artwork",
+   "file": "frame-4.svg"
+  },
+  {
+   "id": "frame-5",
+   "kind": "frame",
+   "category": 1,
+   "names": [
+    "Korean cute · Pearls",
+    "เกาหลี · ไข่มุก"
+   ],
+   "keywords": [
+    "Korean cute · Pearls",
+    "เกาหลี · ไข่มุก",
+    "Korean cute",
+    "เกาหลี"
+   ],
+   "thumbnail": "frame-5.svg",
+   "license": "Original project artwork",
+   "file": "frame-5.svg"
+  },
+  {
+   "id": "frame-6",
+   "kind": "frame",
+   "category": 1,
+   "names": [
+    "Korean cute · Garland",
+    "เกาหลี · พวงมาลัย"
+   ],
+   "keywords": [
+    "Korean cute · Garland",
+    "เกาหลี · พวงมาลัย",
+    "Korean cute",
+    "เกาหลี"
+   ],
+   "thumbnail": "frame-6.svg",
+   "license": "Original project artwork",
+   "file": "frame-6.svg"
+  },
+  {
+   "id": "frame-7",
+   "kind": "frame",
+   "category": 1,
+   "names": [
+    "Korean cute · Cinema",
+    "เกาหลี · ฟิล์ม"
+   ],
+   "keywords": [
+    "Korean cute · Cinema",
+    "เกาหลี · ฟิล์ม",
+    "Korean cute",
+    "เกาหลี"
+   ],
+   "thumbnail": "frame-7.svg",
+   "license": "Original project artwork",
+   "file": "frame-7.svg"
+  },
+  {
+   "id": "paper-2",
+   "kind": "paper",
+   "category": 1,
+   "names": [
+    "Korean cute · Dots",
+    "เกาหลี · จุด"
+   ],
+   "keywords": [
+    "Korean cute · Dots",
+    "เกาหลี · จุด",
+    "Korean cute",
+    "เกาหลี"
+   ],
+   "thumbnail": "paper-2.svg",
+   "license": "Original project artwork",
+   "file": "paper-2.svg"
+  },
+  {
+   "id": "style-2",
+   "kind": "style",
+   "category": 1,
+   "names": [
+    "Korean cute album",
+    "เกาหลี อัลบั้ม"
+   ],
+   "keywords": [
+    "Korean cute album",
+    "เกาหลี อัลบั้ม",
+    "Korean cute",
+    "เกาหลี"
+   ],
+   "thumbnail": "style-2.webp",
+   "license": "Original project artwork",
+   "frame": 5,
+   "paper": 2,
+   "sticker": 15,
+   "layout": "duet",
+   "ink": "#bf6655",
+   "tone": "#f5dacc",
+   "file": "style-2.svg"
+  },
+  {
+   "id": "paper-3",
+   "kind": "paper",
+   "category": 1,
+   "names": [
+    "Korean cute · Waves",
+    "เกาหลี · คลื่น"
+   ],
+   "keywords": [
+    "Korean cute · Waves",
+    "เกาหลี · คลื่น",
+    "Korean cute",
+    "เกาหลี"
+   ],
+   "thumbnail": "paper-3.svg",
+   "license": "Original project artwork",
+   "file": "paper-3.svg"
+  },
+  {
+   "id": "style-3",
+   "kind": "style",
+   "category": 1,
+   "names": [
+    "Korean cute diary",
+    "เกาหลี ไดอารี"
+   ],
+   "keywords": [
+    "Korean cute diary",
+    "เกาหลี ไดอารี",
+    "Korean cute",
+    "เกาหลี"
+   ],
+   "thumbnail": "style-3.webp",
+   "license": "Original project artwork",
+   "frame": 6,
+   "paper": 3,
+   "sticker": 22,
+   "layout": "cascade",
+   "ink": "#bf6655",
+   "tone": "#f5dacc",
+   "file": "style-3.svg"
+  },
+  {
+   "id": "sticker-30",
+   "kind": "sticker",
+   "category": 2,
+   "names": [
+    "letter · Cutout",
+    "จดหมาย · ไดคัต"
+   ],
+   "keywords": [
+    "letter · Cutout",
+    "จดหมาย · ไดคัต",
+    "Romance",
+    "โรแมนติก"
+   ],
+   "thumbnail": "sticker-30.svg",
+   "license": "Original project artwork",
+   "file": "sticker-30.svg"
+  },
+  {
+   "id": "sticker-31",
+   "kind": "sticker",
+   "category": 2,
+   "names": [
+    "letter · Seal",
+    "จดหมาย · ตราประทับ"
+   ],
+   "keywords": [
+    "letter · Seal",
+    "จดหมาย · ตราประทับ",
+    "Romance",
+    "โรแมนติก"
+   ],
+   "thumbnail": "sticker-31.svg",
+   "license": "Original project artwork",
+   "file": "sticker-31.svg"
+  },
+  {
+   "id": "sticker-32",
+   "kind": "sticker",
+   "category": 2,
+   "names": [
+    "letter · Washi",
+    "จดหมาย · เทป"
+   ],
+   "keywords": [
+    "letter · Washi",
+    "จดหมาย · เทป",
+    "Romance",
+    "โรแมนติก"
+   ],
+   "thumbnail": "sticker-32.svg",
+   "license": "Original project artwork",
+   "file": "sticker-32.svg"
+  },
+  {
+   "id": "sticker-33",
+   "kind": "sticker",
+   "category": 2,
+   "names": [
+    "letter · Postage",
+    "จดหมาย · แสตมป์"
+   ],
+   "keywords": [
+    "letter · Postage",
+    "จดหมาย · แสตมป์",
+    "Romance",
+    "โรแมนติก"
+   ],
+   "thumbnail": "sticker-33.svg",
+   "license": "Original project artwork",
+   "file": "sticker-33.svg"
+  },
+  {
+   "id": "sticker-34",
+   "kind": "sticker",
+   "category": 2,
+   "names": [
+    "letter · Duo",
+    "จดหมาย · คู่"
+   ],
+   "keywords": [
+    "letter · Duo",
+    "จดหมาย · คู่",
+    "Romance",
+    "โรแมนติก"
+   ],
+   "thumbnail": "sticker-34.svg",
+   "license": "Original project artwork",
+   "file": "sticker-34.svg"
+  },
+  {
+   "id": "sticker-35",
+   "kind": "sticker",
+   "category": 2,
+   "names": [
+    "lips · Cutout",
+    "ริมฝีปาก · ไดคัต"
+   ],
+   "keywords": [
+    "lips · Cutout",
+    "ริมฝีปาก · ไดคัต",
+    "Romance",
+    "โรแมนติก"
+   ],
+   "thumbnail": "sticker-35.svg",
+   "license": "Original project artwork",
+   "file": "sticker-35.svg"
+  },
+  {
+   "id": "sticker-36",
+   "kind": "sticker",
+   "category": 2,
+   "names": [
+    "lips · Seal",
+    "ริมฝีปาก · ตราประทับ"
+   ],
+   "keywords": [
+    "lips · Seal",
+    "ริมฝีปาก · ตราประทับ",
+    "Romance",
+    "โรแมนติก"
+   ],
+   "thumbnail": "sticker-36.svg",
+   "license": "Original project artwork",
+   "file": "sticker-36.svg"
+  },
+  {
+   "id": "sticker-37",
+   "kind": "sticker",
+   "category": 2,
+   "names": [
+    "lips · Washi",
+    "ริมฝีปาก · เทป"
+   ],
+   "keywords": [
+    "lips · Washi",
+    "ริมฝีปาก · เทป",
+    "Romance",
+    "โรแมนติก"
+   ],
+   "thumbnail": "sticker-37.svg",
+   "license": "Original project artwork",
+   "file": "sticker-37.svg"
+  },
+  {
+   "id": "sticker-38",
+   "kind": "sticker",
+   "category": 2,
+   "names": [
+    "lips · Postage",
+    "ริมฝีปาก · แสตมป์"
+   ],
+   "keywords": [
+    "lips · Postage",
+    "ริมฝีปาก · แสตมป์",
+    "Romance",
+    "โรแมนติก"
+   ],
+   "thumbnail": "sticker-38.svg",
+   "license": "Original project artwork",
+   "file": "sticker-38.svg"
+  },
+  {
+   "id": "sticker-39",
+   "kind": "sticker",
+   "category": 2,
+   "names": [
+    "lips · Duo",
+    "ริมฝีปาก · คู่"
+   ],
+   "keywords": [
+    "lips · Duo",
+    "ริมฝีปาก · คู่",
+    "Romance",
+    "โรแมนติก"
+   ],
+   "thumbnail": "sticker-39.svg",
+   "license": "Original project artwork",
+   "file": "sticker-39.svg"
+  },
+  {
+   "id": "sticker-40",
+   "kind": "sticker",
+   "category": 2,
+   "names": [
+    "lock · Cutout",
+    "กุญแจ · ไดคัต"
+   ],
+   "keywords": [
+    "lock · Cutout",
+    "กุญแจ · ไดคัต",
+    "Romance",
+    "โรแมนติก"
+   ],
+   "thumbnail": "sticker-40.svg",
+   "license": "Original project artwork",
+   "file": "sticker-40.svg"
+  },
+  {
+   "id": "sticker-41",
+   "kind": "sticker",
+   "category": 2,
+   "names": [
+    "lock · Seal",
+    "กุญแจ · ตราประทับ"
+   ],
+   "keywords": [
+    "lock · Seal",
+    "กุญแจ · ตราประทับ",
+    "Romance",
+    "โรแมนติก"
+   ],
+   "thumbnail": "sticker-41.svg",
+   "license": "Original project artwork",
+   "file": "sticker-41.svg"
+  },
+  {
+   "id": "sticker-42",
+   "kind": "sticker",
+   "category": 2,
+   "names": [
+    "lock · Washi",
+    "กุญแจ · เทป"
+   ],
+   "keywords": [
+    "lock · Washi",
+    "กุญแจ · เทป",
+    "Romance",
+    "โรแมนติก"
+   ],
+   "thumbnail": "sticker-42.svg",
+   "license": "Original project artwork",
+   "file": "sticker-42.svg"
+  },
+  {
+   "id": "sticker-43",
+   "kind": "sticker",
+   "category": 2,
+   "names": [
+    "lock · Postage",
+    "กุญแจ · แสตมป์"
+   ],
+   "keywords": [
+    "lock · Postage",
+    "กุญแจ · แสตมป์",
+    "Romance",
+    "โรแมนติก"
+   ],
+   "thumbnail": "sticker-43.svg",
+   "license": "Original project artwork",
+   "file": "sticker-43.svg"
+  },
+  {
+   "id": "sticker-44",
+   "kind": "sticker",
+   "category": 2,
+   "names": [
+    "lock · Duo",
+    "กุญแจ · คู่"
+   ],
+   "keywords": [
+    "lock · Duo",
+    "กุญแจ · คู่",
+    "Romance",
+    "โรแมนติก"
+   ],
+   "thumbnail": "sticker-44.svg",
+   "license": "Original project artwork",
+   "file": "sticker-44.svg"
+  },
+  {
+   "id": "frame-8",
+   "kind": "frame",
+   "category": 2,
+   "names": [
+    "Romance · Gilt",
+    "โรแมนติก · เส้นคู่"
+   ],
+   "keywords": [
+    "Romance · Gilt",
+    "โรแมนติก · เส้นคู่",
+    "Romance",
+    "โรแมนติก"
+   ],
+   "thumbnail": "frame-8.svg",
+   "license": "Original project artwork",
+   "file": "frame-8.svg"
+  },
+  {
+   "id": "frame-9",
+   "kind": "frame",
+   "category": 2,
+   "names": [
+    "Romance · Pearls",
+    "โรแมนติก · ไข่มุก"
+   ],
+   "keywords": [
+    "Romance · Pearls",
+    "โรแมนติก · ไข่มุก",
+    "Romance",
+    "โรแมนติก"
+   ],
+   "thumbnail": "frame-9.svg",
+   "license": "Original project artwork",
+   "file": "frame-9.svg"
+  },
+  {
+   "id": "frame-10",
+   "kind": "frame",
+   "category": 2,
+   "names": [
+    "Romance · Garland",
+    "โรแมนติก · พวงมาลัย"
+   ],
+   "keywords": [
+    "Romance · Garland",
+    "โรแมนติก · พวงมาลัย",
+    "Romance",
+    "โรแมนติก"
+   ],
+   "thumbnail": "frame-10.svg",
+   "license": "Original project artwork",
+   "file": "frame-10.svg"
+  },
+  {
+   "id": "frame-11",
+   "kind": "frame",
+   "category": 2,
+   "names": [
+    "Romance · Cinema",
+    "โรแมนติก · ฟิล์ม"
+   ],
+   "keywords": [
+    "Romance · Cinema",
+    "โรแมนติก · ฟิล์ม",
+    "Romance",
+    "โรแมนติก"
+   ],
+   "thumbnail": "frame-11.svg",
+   "license": "Original project artwork",
+   "file": "frame-11.svg"
+  },
+  {
+   "id": "paper-4",
+   "kind": "paper",
+   "category": 2,
+   "names": [
+    "Romance · Pinstripe",
+    "โรแมนติก · ทางยาว"
+   ],
+   "keywords": [
+    "Romance · Pinstripe",
+    "โรแมนติก · ทางยาว",
+    "Romance",
+    "โรแมนติก"
+   ],
+   "thumbnail": "paper-4.svg",
+   "license": "Original project artwork",
+   "file": "paper-4.svg"
+  },
+  {
+   "id": "style-4",
+   "kind": "style",
+   "category": 2,
+   "names": [
+    "Romance album",
+    "โรแมนติก อัลบั้ม"
+   ],
+   "keywords": [
+    "Romance album",
+    "โรแมนติก อัลบั้ม",
+    "Romance",
+    "โรแมนติก"
+   ],
+   "thumbnail": "style-4.webp",
+   "license": "Original project artwork",
+   "frame": 10,
+   "paper": 4,
+   "sticker": 30,
+   "layout": "grid",
+   "ink": "#bb3f52",
+   "tone": "#ffe2dc",
+   "file": "style-4.svg"
+  },
+  {
+   "id": "paper-5",
+   "kind": "paper",
+   "category": 2,
+   "names": [
+    "Romance · Check",
+    "โรแมนติก · หมากรุก"
+   ],
+   "keywords": [
+    "Romance · Check",
+    "โรแมนติก · หมากรุก",
+    "Romance",
+    "โรแมนติก"
+   ],
+   "thumbnail": "paper-5.svg",
+   "license": "Original project artwork",
+   "file": "paper-5.svg"
+  },
+  {
+   "id": "style-5",
+   "kind": "style",
+   "category": 2,
+   "names": [
+    "Romance diary",
+    "โรแมนติก ไดอารี"
+   ],
+   "keywords": [
+    "Romance diary",
+    "โรแมนติก ไดอารี",
+    "Romance",
+    "โรแมนติก"
+   ],
+   "thumbnail": "style-5.webp",
+   "license": "Original project artwork",
+   "frame": 11,
+   "paper": 5,
+   "sticker": 37,
+   "layout": "diary",
+   "ink": "#bb3f52",
+   "tone": "#ffe2dc",
+   "file": "style-5.svg"
+  },
+  {
+   "id": "sticker-45",
+   "kind": "sticker",
+   "category": 3,
+   "names": [
+    "camera · Cutout",
+    "กล้อง · ไดคัต"
+   ],
+   "keywords": [
+    "camera · Cutout",
+    "กล้อง · ไดคัต",
+    "Vintage film",
+    "ฟิล์ม"
+   ],
+   "thumbnail": "sticker-45.svg",
+   "license": "Original project artwork",
+   "file": "sticker-45.svg"
+  },
+  {
+   "id": "sticker-46",
+   "kind": "sticker",
+   "category": 3,
+   "names": [
+    "camera · Seal",
+    "กล้อง · ตราประทับ"
+   ],
+   "keywords": [
+    "camera · Seal",
+    "กล้อง · ตราประทับ",
+    "Vintage film",
+    "ฟิล์ม"
+   ],
+   "thumbnail": "sticker-46.svg",
+   "license": "Original project artwork",
+   "file": "sticker-46.svg"
+  },
+  {
+   "id": "sticker-47",
+   "kind": "sticker",
+   "category": 3,
+   "names": [
+    "camera · Washi",
+    "กล้อง · เทป"
+   ],
+   "keywords": [
+    "camera · Washi",
+    "กล้อง · เทป",
+    "Vintage film",
+    "ฟิล์ม"
+   ],
+   "thumbnail": "sticker-47.svg",
+   "license": "Original project artwork",
+   "file": "sticker-47.svg"
+  },
+  {
+   "id": "sticker-48",
+   "kind": "sticker",
+   "category": 3,
+   "names": [
+    "camera · Postage",
+    "กล้อง · แสตมป์"
+   ],
+   "keywords": [
+    "camera · Postage",
+    "กล้อง · แสตมป์",
+    "Vintage film",
+    "ฟิล์ม"
+   ],
+   "thumbnail": "sticker-48.svg",
+   "license": "Original project artwork",
+   "file": "sticker-48.svg"
+  },
+  {
+   "id": "sticker-49",
+   "kind": "sticker",
+   "category": 3,
+   "names": [
+    "camera · Duo",
+    "กล้อง · คู่"
+   ],
+   "keywords": [
+    "camera · Duo",
+    "กล้อง · คู่",
+    "Vintage film",
+    "ฟิล์ม"
+   ],
+   "thumbnail": "sticker-49.svg",
+   "license": "Original project artwork",
+   "file": "sticker-49.svg"
+  },
+  {
+   "id": "sticker-50",
+   "kind": "sticker",
+   "category": 3,
+   "names": [
+    "film · Cutout",
+    "ฟิล์ม · ไดคัต"
+   ],
+   "keywords": [
+    "film · Cutout",
+    "ฟิล์ม · ไดคัต",
+    "Vintage film",
+    "ฟิล์ม"
+   ],
+   "thumbnail": "sticker-50.svg",
+   "license": "Original project artwork",
+   "file": "sticker-50.svg"
+  },
+  {
+   "id": "sticker-51",
+   "kind": "sticker",
+   "category": 3,
+   "names": [
+    "film · Seal",
+    "ฟิล์ม · ตราประทับ"
+   ],
+   "keywords": [
+    "film · Seal",
+    "ฟิล์ม · ตราประทับ",
+    "Vintage film",
+    "ฟิล์ม"
+   ],
+   "thumbnail": "sticker-51.svg",
+   "license": "Original project artwork",
+   "file": "sticker-51.svg"
+  },
+  {
+   "id": "sticker-52",
+   "kind": "sticker",
+   "category": 3,
+   "names": [
+    "film · Washi",
+    "ฟิล์ม · เทป"
+   ],
+   "keywords": [
+    "film · Washi",
+    "ฟิล์ม · เทป",
+    "Vintage film",
+    "ฟิล์ม"
+   ],
+   "thumbnail": "sticker-52.svg",
+   "license": "Original project artwork",
+   "file": "sticker-52.svg"
+  },
+  {
+   "id": "sticker-53",
+   "kind": "sticker",
+   "category": 3,
+   "names": [
+    "film · Postage",
+    "ฟิล์ม · แสตมป์"
+   ],
+   "keywords": [
+    "film · Postage",
+    "ฟิล์ม · แสตมป์",
+    "Vintage film",
+    "ฟิล์ม"
+   ],
+   "thumbnail": "sticker-53.svg",
+   "license": "Original project artwork",
+   "file": "sticker-53.svg"
+  },
+  {
+   "id": "sticker-54",
+   "kind": "sticker",
+   "category": 3,
+   "names": [
+    "film · Duo",
+    "ฟิล์ม · คู่"
+   ],
+   "keywords": [
+    "film · Duo",
+    "ฟิล์ม · คู่",
+    "Vintage film",
+    "ฟิล์ม"
+   ],
+   "thumbnail": "sticker-54.svg",
+   "license": "Original project artwork",
+   "file": "sticker-54.svg"
+  },
+  {
+   "id": "sticker-55",
+   "kind": "sticker",
+   "category": 3,
+   "names": [
+    "record · Cutout",
+    "แผ่นเสียง · ไดคัต"
+   ],
+   "keywords": [
+    "record · Cutout",
+    "แผ่นเสียง · ไดคัต",
+    "Vintage film",
+    "ฟิล์ม"
+   ],
+   "thumbnail": "sticker-55.svg",
+   "license": "Original project artwork",
+   "file": "sticker-55.svg"
+  },
+  {
+   "id": "sticker-56",
+   "kind": "sticker",
+   "category": 3,
+   "names": [
+    "record · Seal",
+    "แผ่นเสียง · ตราประทับ"
+   ],
+   "keywords": [
+    "record · Seal",
+    "แผ่นเสียง · ตราประทับ",
+    "Vintage film",
+    "ฟิล์ม"
+   ],
+   "thumbnail": "sticker-56.svg",
+   "license": "Original project artwork",
+   "file": "sticker-56.svg"
+  },
+  {
+   "id": "sticker-57",
+   "kind": "sticker",
+   "category": 3,
+   "names": [
+    "record · Washi",
+    "แผ่นเสียง · เทป"
+   ],
+   "keywords": [
+    "record · Washi",
+    "แผ่นเสียง · เทป",
+    "Vintage film",
+    "ฟิล์ม"
+   ],
+   "thumbnail": "sticker-57.svg",
+   "license": "Original project artwork",
+   "file": "sticker-57.svg"
+  },
+  {
+   "id": "sticker-58",
+   "kind": "sticker",
+   "category": 3,
+   "names": [
+    "record · Postage",
+    "แผ่นเสียง · แสตมป์"
+   ],
+   "keywords": [
+    "record · Postage",
+    "แผ่นเสียง · แสตมป์",
+    "Vintage film",
+    "ฟิล์ม"
+   ],
+   "thumbnail": "sticker-58.svg",
+   "license": "Original project artwork",
+   "file": "sticker-58.svg"
+  },
+  {
+   "id": "sticker-59",
+   "kind": "sticker",
+   "category": 3,
+   "names": [
+    "record · Duo",
+    "แผ่นเสียง · คู่"
+   ],
+   "keywords": [
+    "record · Duo",
+    "แผ่นเสียง · คู่",
+    "Vintage film",
+    "ฟิล์ม"
+   ],
+   "thumbnail": "sticker-59.svg",
+   "license": "Original project artwork",
+   "file": "sticker-59.svg"
+  },
+  {
+   "id": "frame-12",
+   "kind": "frame",
+   "category": 3,
+   "names": [
+    "Vintage film · Gilt",
+    "ฟิล์ม · เส้นคู่"
+   ],
+   "keywords": [
+    "Vintage film · Gilt",
+    "ฟิล์ม · เส้นคู่",
+    "Vintage film",
+    "ฟิล์ม"
+   ],
+   "thumbnail": "frame-12.svg",
+   "license": "Original project artwork",
+   "file": "frame-12.svg"
+  },
+  {
+   "id": "frame-13",
+   "kind": "frame",
+   "category": 3,
+   "names": [
+    "Vintage film · Pearls",
+    "ฟิล์ม · ไข่มุก"
+   ],
+   "keywords": [
+    "Vintage film · Pearls",
+    "ฟิล์ม · ไข่มุก",
+    "Vintage film",
+    "ฟิล์ม"
+   ],
+   "thumbnail": "frame-13.svg",
+   "license": "Original project artwork",
+   "file": "frame-13.svg"
+  },
+  {
+   "id": "frame-14",
+   "kind": "frame",
+   "category": 3,
+   "names": [
+    "Vintage film · Garland",
+    "ฟิล์ม · พวงมาลัย"
+   ],
+   "keywords": [
+    "Vintage film · Garland",
+    "ฟิล์ม · พวงมาลัย",
+    "Vintage film",
+    "ฟิล์ม"
+   ],
+   "thumbnail": "frame-14.svg",
+   "license": "Original project artwork",
+   "file": "frame-14.svg"
+  },
+  {
+   "id": "frame-15",
+   "kind": "frame",
+   "category": 3,
+   "names": [
+    "Vintage film · Cinema",
+    "ฟิล์ม · ฟิล์ม"
+   ],
+   "keywords": [
+    "Vintage film · Cinema",
+    "ฟิล์ม · ฟิล์ม",
+    "Vintage film",
+    "ฟิล์ม"
+   ],
+   "thumbnail": "frame-15.svg",
+   "license": "Original project artwork",
+   "file": "frame-15.svg"
+  },
+  {
+   "id": "paper-6",
+   "kind": "paper",
+   "category": 3,
+   "names": [
+    "Vintage film · Motif",
+    "ฟิล์ม · ลายพิมพ์"
+   ],
+   "keywords": [
+    "Vintage film · Motif",
+    "ฟิล์ม · ลายพิมพ์",
+    "Vintage film",
+    "ฟิล์ม"
+   ],
+   "thumbnail": "paper-6.svg",
+   "license": "Original project artwork",
+   "file": "paper-6.svg"
+  },
+  {
+   "id": "style-6",
+   "kind": "style",
+   "category": 3,
+   "names": [
+    "Vintage film album",
+    "ฟิล์ม อัลบั้ม"
+   ],
+   "keywords": [
+    "Vintage film album",
+    "ฟิล์ม อัลบั้ม",
+    "Vintage film",
+    "ฟิล์ม"
+   ],
+   "thumbnail": "style-6.webp",
+   "license": "Original project artwork",
+   "frame": 15,
+   "paper": 6,
+   "sticker": 45,
+   "layout": "duet",
+   "ink": "#734732",
+   "tone": "#e7c8a8",
+   "file": "style-6.svg"
+  },
+  {
+   "id": "paper-7",
+   "kind": "paper",
+   "category": 3,
+   "names": [
+    "Vintage film · Paper",
+    "ฟิล์ม · เนื้อกระดาษ"
+   ],
+   "keywords": [
+    "Vintage film · Paper",
+    "ฟิล์ม · เนื้อกระดาษ",
+    "Vintage film",
+    "ฟิล์ม"
+   ],
+   "thumbnail": "paper-7.svg",
+   "license": "Original project artwork",
+   "file": "paper-7.svg"
+  },
+  {
+   "id": "style-7",
+   "kind": "style",
+   "category": 3,
+   "names": [
+    "Vintage film diary",
+    "ฟิล์ม ไดอารี"
+   ],
+   "keywords": [
+    "Vintage film diary",
+    "ฟิล์ม ไดอารี",
+    "Vintage film",
+    "ฟิล์ม"
+   ],
+   "thumbnail": "style-7.webp",
+   "license": "Original project artwork",
+   "frame": 12,
+   "paper": 7,
+   "sticker": 52,
+   "layout": "cascade",
+   "ink": "#734732",
+   "tone": "#e7c8a8",
+   "file": "style-7.svg"
+  },
+  {
+   "id": "sticker-60",
+   "kind": "sticker",
+   "category": 4,
+   "names": [
+    "note · Cutout",
+    "กระดาษ · ไดคัต"
+   ],
+   "keywords": [
+    "note · Cutout",
+    "กระดาษ · ไดคัต",
+    "Scrapbook",
+    "สมุดบันทึก"
+   ],
+   "thumbnail": "sticker-60.svg",
+   "license": "Original project artwork",
+   "file": "sticker-60.svg"
+  },
+  {
+   "id": "sticker-61",
+   "kind": "sticker",
+   "category": 4,
+   "names": [
+    "note · Seal",
+    "กระดาษ · ตราประทับ"
+   ],
+   "keywords": [
+    "note · Seal",
+    "กระดาษ · ตราประทับ",
+    "Scrapbook",
+    "สมุดบันทึก"
+   ],
+   "thumbnail": "sticker-61.svg",
+   "license": "Original project artwork",
+   "file": "sticker-61.svg"
+  },
+  {
+   "id": "sticker-62",
+   "kind": "sticker",
+   "category": 4,
+   "names": [
+    "note · Washi",
+    "กระดาษ · เทป"
+   ],
+   "keywords": [
+    "note · Washi",
+    "กระดาษ · เทป",
+    "Scrapbook",
+    "สมุดบันทึก"
+   ],
+   "thumbnail": "sticker-62.svg",
+   "license": "Original project artwork",
+   "file": "sticker-62.svg"
+  },
+  {
+   "id": "sticker-63",
+   "kind": "sticker",
+   "category": 4,
+   "names": [
+    "note · Postage",
+    "กระดาษ · แสตมป์"
+   ],
+   "keywords": [
+    "note · Postage",
+    "กระดาษ · แสตมป์",
+    "Scrapbook",
+    "สมุดบันทึก"
+   ],
+   "thumbnail": "sticker-63.svg",
+   "license": "Original project artwork",
+   "file": "sticker-63.svg"
+  },
+  {
+   "id": "sticker-64",
+   "kind": "sticker",
+   "category": 4,
+   "names": [
+    "note · Duo",
+    "กระดาษ · คู่"
+   ],
+   "keywords": [
+    "note · Duo",
+    "กระดาษ · คู่",
+    "Scrapbook",
+    "สมุดบันทึก"
+   ],
+   "thumbnail": "sticker-64.svg",
+   "license": "Original project artwork",
+   "file": "sticker-64.svg"
+  },
+  {
+   "id": "sticker-65",
+   "kind": "sticker",
+   "category": 4,
+   "names": [
+    "pencil · Cutout",
+    "ดินสอ · ไดคัต"
+   ],
+   "keywords": [
+    "pencil · Cutout",
+    "ดินสอ · ไดคัต",
+    "Scrapbook",
+    "สมุดบันทึก"
+   ],
+   "thumbnail": "sticker-65.svg",
+   "license": "Original project artwork",
+   "file": "sticker-65.svg"
+  },
+  {
+   "id": "sticker-66",
+   "kind": "sticker",
+   "category": 4,
+   "names": [
+    "pencil · Seal",
+    "ดินสอ · ตราประทับ"
+   ],
+   "keywords": [
+    "pencil · Seal",
+    "ดินสอ · ตราประทับ",
+    "Scrapbook",
+    "สมุดบันทึก"
+   ],
+   "thumbnail": "sticker-66.svg",
+   "license": "Original project artwork",
+   "file": "sticker-66.svg"
+  },
+  {
+   "id": "sticker-67",
+   "kind": "sticker",
+   "category": 4,
+   "names": [
+    "pencil · Washi",
+    "ดินสอ · เทป"
+   ],
+   "keywords": [
+    "pencil · Washi",
+    "ดินสอ · เทป",
+    "Scrapbook",
+    "สมุดบันทึก"
+   ],
+   "thumbnail": "sticker-67.svg",
+   "license": "Original project artwork",
+   "file": "sticker-67.svg"
+  },
+  {
+   "id": "sticker-68",
+   "kind": "sticker",
+   "category": 4,
+   "names": [
+    "pencil · Postage",
+    "ดินสอ · แสตมป์"
+   ],
+   "keywords": [
+    "pencil · Postage",
+    "ดินสอ · แสตมป์",
+    "Scrapbook",
+    "สมุดบันทึก"
+   ],
+   "thumbnail": "sticker-68.svg",
+   "license": "Original project artwork",
+   "file": "sticker-68.svg"
+  },
+  {
+   "id": "sticker-69",
+   "kind": "sticker",
+   "category": 4,
+   "names": [
+    "pencil · Duo",
+    "ดินสอ · คู่"
+   ],
+   "keywords": [
+    "pencil · Duo",
+    "ดินสอ · คู่",
+    "Scrapbook",
+    "สมุดบันทึก"
+   ],
+   "thumbnail": "sticker-69.svg",
+   "license": "Original project artwork",
+   "file": "sticker-69.svg"
+  },
+  {
+   "id": "sticker-70",
+   "kind": "sticker",
+   "category": 4,
+   "names": [
+    "clip · Cutout",
+    "คลิป · ไดคัต"
+   ],
+   "keywords": [
+    "clip · Cutout",
+    "คลิป · ไดคัต",
+    "Scrapbook",
+    "สมุดบันทึก"
+   ],
+   "thumbnail": "sticker-70.svg",
+   "license": "Original project artwork",
+   "file": "sticker-70.svg"
+  },
+  {
+   "id": "sticker-71",
+   "kind": "sticker",
+   "category": 4,
+   "names": [
+    "clip · Seal",
+    "คลิป · ตราประทับ"
+   ],
+   "keywords": [
+    "clip · Seal",
+    "คลิป · ตราประทับ",
+    "Scrapbook",
+    "สมุดบันทึก"
+   ],
+   "thumbnail": "sticker-71.svg",
+   "license": "Original project artwork",
+   "file": "sticker-71.svg"
+  },
+  {
+   "id": "sticker-72",
+   "kind": "sticker",
+   "category": 4,
+   "names": [
+    "clip · Washi",
+    "คลิป · เทป"
+   ],
+   "keywords": [
+    "clip · Washi",
+    "คลิป · เทป",
+    "Scrapbook",
+    "สมุดบันทึก"
+   ],
+   "thumbnail": "sticker-72.svg",
+   "license": "Original project artwork",
+   "file": "sticker-72.svg"
+  },
+  {
+   "id": "sticker-73",
+   "kind": "sticker",
+   "category": 4,
+   "names": [
+    "clip · Postage",
+    "คลิป · แสตมป์"
+   ],
+   "keywords": [
+    "clip · Postage",
+    "คลิป · แสตมป์",
+    "Scrapbook",
+    "สมุดบันทึก"
+   ],
+   "thumbnail": "sticker-73.svg",
+   "license": "Original project artwork",
+   "file": "sticker-73.svg"
+  },
+  {
+   "id": "sticker-74",
+   "kind": "sticker",
+   "category": 4,
+   "names": [
+    "clip · Duo",
+    "คลิป · คู่"
+   ],
+   "keywords": [
+    "clip · Duo",
+    "คลิป · คู่",
+    "Scrapbook",
+    "สมุดบันทึก"
+   ],
+   "thumbnail": "sticker-74.svg",
+   "license": "Original project artwork",
+   "file": "sticker-74.svg"
+  },
+  {
+   "id": "frame-16",
+   "kind": "frame",
+   "category": 4,
+   "names": [
+    "Scrapbook · Gilt",
+    "สมุดบันทึก · เส้นคู่"
+   ],
+   "keywords": [
+    "Scrapbook · Gilt",
+    "สมุดบันทึก · เส้นคู่",
+    "Scrapbook",
+    "สมุดบันทึก"
+   ],
+   "thumbnail": "frame-16.svg",
+   "license": "Original project artwork",
+   "file": "frame-16.svg"
+  },
+  {
+   "id": "frame-17",
+   "kind": "frame",
+   "category": 4,
+   "names": [
+    "Scrapbook · Pearls",
+    "สมุดบันทึก · ไข่มุก"
+   ],
+   "keywords": [
+    "Scrapbook · Pearls",
+    "สมุดบันทึก · ไข่มุก",
+    "Scrapbook",
+    "สมุดบันทึก"
+   ],
+   "thumbnail": "frame-17.svg",
+   "license": "Original project artwork",
+   "file": "frame-17.svg"
+  },
+  {
+   "id": "frame-18",
+   "kind": "frame",
+   "category": 4,
+   "names": [
+    "Scrapbook · Garland",
+    "สมุดบันทึก · พวงมาลัย"
+   ],
+   "keywords": [
+    "Scrapbook · Garland",
+    "สมุดบันทึก · พวงมาลัย",
+    "Scrapbook",
+    "สมุดบันทึก"
+   ],
+   "thumbnail": "frame-18.svg",
+   "license": "Original project artwork",
+   "file": "frame-18.svg"
+  },
+  {
+   "id": "frame-19",
+   "kind": "frame",
+   "category": 4,
+   "names": [
+    "Scrapbook · Cinema",
+    "สมุดบันทึก · ฟิล์ม"
+   ],
+   "keywords": [
+    "Scrapbook · Cinema",
+    "สมุดบันทึก · ฟิล์ม",
+    "Scrapbook",
+    "สมุดบันทึก"
+   ],
+   "thumbnail": "frame-19.svg",
+   "license": "Original project artwork",
+   "file": "frame-19.svg"
+  },
+  {
+   "id": "paper-8",
+   "kind": "paper",
+   "category": 4,
+   "names": [
+    "Scrapbook · Waves",
+    "สมุดบันทึก · คลื่น"
+   ],
+   "keywords": [
+    "Scrapbook · Waves",
+    "สมุดบันทึก · คลื่น",
+    "Scrapbook",
+    "สมุดบันทึก"
+   ],
+   "thumbnail": "paper-8.svg",
+   "license": "Original project artwork",
+   "file": "paper-8.svg"
+  },
+  {
+   "id": "style-8",
+   "kind": "style",
+   "category": 4,
+   "names": [
+    "Scrapbook album",
+    "สมุดบันทึก อัลบั้ม"
+   ],
+   "keywords": [
+    "Scrapbook album",
+    "สมุดบันทึก อัลบั้ม",
+    "Scrapbook",
+    "สมุดบันทึก"
+   ],
+   "thumbnail": "style-8.webp",
+   "license": "Original project artwork",
+   "frame": 16,
+   "paper": 8,
+   "sticker": 60,
+   "layout": "grid",
+   "ink": "#886148",
+   "tone": "#e8d7b9",
+   "file": "style-8.svg"
+  },
+  {
+   "id": "paper-9",
+   "kind": "paper",
+   "category": 4,
+   "names": [
+    "Scrapbook · Diamond",
+    "สมุดบันทึก · ข้าวหลามตัด"
+   ],
+   "keywords": [
+    "Scrapbook · Diamond",
+    "สมุดบันทึก · ข้าวหลามตัด",
+    "Scrapbook",
+    "สมุดบันทึก"
+   ],
+   "thumbnail": "paper-9.svg",
+   "license": "Original project artwork",
+   "file": "paper-9.svg"
+  },
+  {
+   "id": "style-9",
+   "kind": "style",
+   "category": 4,
+   "names": [
+    "Scrapbook diary",
+    "สมุดบันทึก ไดอารี"
+   ],
+   "keywords": [
+    "Scrapbook diary",
+    "สมุดบันทึก ไดอารี",
+    "Scrapbook",
+    "สมุดบันทึก"
+   ],
+   "thumbnail": "style-9.webp",
+   "license": "Original project artwork",
+   "frame": 17,
+   "paper": 9,
+   "sticker": 67,
+   "layout": "diary",
+   "ink": "#886148",
+   "tone": "#e8d7b9",
+   "file": "style-9.svg"
+  },
+  {
+   "id": "sticker-75",
+   "kind": "sticker",
+   "category": 5,
+   "names": [
+    "bag · Cutout",
+    "กระเป๋า · ไดคัต"
+   ],
+   "keywords": [
+    "bag · Cutout",
+    "กระเป๋า · ไดคัต",
+    "Editorial",
+    "แฟชั่น"
+   ],
+   "thumbnail": "sticker-75.svg",
+   "license": "Original project artwork",
+   "file": "sticker-75.svg"
+  },
+  {
+   "id": "sticker-76",
+   "kind": "sticker",
+   "category": 5,
+   "names": [
+    "bag · Seal",
+    "กระเป๋า · ตราประทับ"
+   ],
+   "keywords": [
+    "bag · Seal",
+    "กระเป๋า · ตราประทับ",
+    "Editorial",
+    "แฟชั่น"
+   ],
+   "thumbnail": "sticker-76.svg",
+   "license": "Original project artwork",
+   "file": "sticker-76.svg"
+  },
+  {
+   "id": "sticker-77",
+   "kind": "sticker",
+   "category": 5,
+   "names": [
+    "bag · Washi",
+    "กระเป๋า · เทป"
+   ],
+   "keywords": [
+    "bag · Washi",
+    "กระเป๋า · เทป",
+    "Editorial",
+    "แฟชั่น"
+   ],
+   "thumbnail": "sticker-77.svg",
+   "license": "Original project artwork",
+   "file": "sticker-77.svg"
+  },
+  {
+   "id": "sticker-78",
+   "kind": "sticker",
+   "category": 5,
+   "names": [
+    "bag · Postage",
+    "กระเป๋า · แสตมป์"
+   ],
+   "keywords": [
+    "bag · Postage",
+    "กระเป๋า · แสตมป์",
+    "Editorial",
+    "แฟชั่น"
+   ],
+   "thumbnail": "sticker-78.svg",
+   "license": "Original project artwork",
+   "file": "sticker-78.svg"
+  },
+  {
+   "id": "sticker-79",
+   "kind": "sticker",
+   "category": 5,
+   "names": [
+    "bag · Duo",
+    "กระเป๋า · คู่"
+   ],
+   "keywords": [
+    "bag · Duo",
+    "กระเป๋า · คู่",
+    "Editorial",
+    "แฟชั่น"
+   ],
+   "thumbnail": "sticker-79.svg",
+   "license": "Original project artwork",
+   "file": "sticker-79.svg"
+  },
+  {
+   "id": "sticker-80",
+   "kind": "sticker",
+   "category": 5,
+   "names": [
+    "glasses · Cutout",
+    "แว่นตา · ไดคัต"
+   ],
+   "keywords": [
+    "glasses · Cutout",
+    "แว่นตา · ไดคัต",
+    "Editorial",
+    "แฟชั่น"
+   ],
+   "thumbnail": "sticker-80.svg",
+   "license": "Original project artwork",
+   "file": "sticker-80.svg"
+  },
+  {
+   "id": "sticker-81",
+   "kind": "sticker",
+   "category": 5,
+   "names": [
+    "glasses · Seal",
+    "แว่นตา · ตราประทับ"
+   ],
+   "keywords": [
+    "glasses · Seal",
+    "แว่นตา · ตราประทับ",
+    "Editorial",
+    "แฟชั่น"
+   ],
+   "thumbnail": "sticker-81.svg",
+   "license": "Original project artwork",
+   "file": "sticker-81.svg"
+  },
+  {
+   "id": "sticker-82",
+   "kind": "sticker",
+   "category": 5,
+   "names": [
+    "glasses · Washi",
+    "แว่นตา · เทป"
+   ],
+   "keywords": [
+    "glasses · Washi",
+    "แว่นตา · เทป",
+    "Editorial",
+    "แฟชั่น"
+   ],
+   "thumbnail": "sticker-82.svg",
+   "license": "Original project artwork",
+   "file": "sticker-82.svg"
+  },
+  {
+   "id": "sticker-83",
+   "kind": "sticker",
+   "category": 5,
+   "names": [
+    "glasses · Postage",
+    "แว่นตา · แสตมป์"
+   ],
+   "keywords": [
+    "glasses · Postage",
+    "แว่นตา · แสตมป์",
+    "Editorial",
+    "แฟชั่น"
+   ],
+   "thumbnail": "sticker-83.svg",
+   "license": "Original project artwork",
+   "file": "sticker-83.svg"
+  },
+  {
+   "id": "sticker-84",
+   "kind": "sticker",
+   "category": 5,
+   "names": [
+    "glasses · Duo",
+    "แว่นตา · คู่"
+   ],
+   "keywords": [
+    "glasses · Duo",
+    "แว่นตา · คู่",
+    "Editorial",
+    "แฟชั่น"
+   ],
+   "thumbnail": "sticker-84.svg",
+   "license": "Original project artwork",
+   "file": "sticker-84.svg"
+  },
+  {
+   "id": "sticker-85",
+   "kind": "sticker",
+   "category": 5,
+   "names": [
+    "perfume · Cutout",
+    "น้ำหอม · ไดคัต"
+   ],
+   "keywords": [
+    "perfume · Cutout",
+    "น้ำหอม · ไดคัต",
+    "Editorial",
+    "แฟชั่น"
+   ],
+   "thumbnail": "sticker-85.svg",
+   "license": "Original project artwork",
+   "file": "sticker-85.svg"
+  },
+  {
+   "id": "sticker-86",
+   "kind": "sticker",
+   "category": 5,
+   "names": [
+    "perfume · Seal",
+    "น้ำหอม · ตราประทับ"
+   ],
+   "keywords": [
+    "perfume · Seal",
+    "น้ำหอม · ตราประทับ",
+    "Editorial",
+    "แฟชั่น"
+   ],
+   "thumbnail": "sticker-86.svg",
+   "license": "Original project artwork",
+   "file": "sticker-86.svg"
+  },
+  {
+   "id": "sticker-87",
+   "kind": "sticker",
+   "category": 5,
+   "names": [
+    "perfume · Washi",
+    "น้ำหอม · เทป"
+   ],
+   "keywords": [
+    "perfume · Washi",
+    "น้ำหอม · เทป",
+    "Editorial",
+    "แฟชั่น"
+   ],
+   "thumbnail": "sticker-87.svg",
+   "license": "Original project artwork",
+   "file": "sticker-87.svg"
+  },
+  {
+   "id": "sticker-88",
+   "kind": "sticker",
+   "category": 5,
+   "names": [
+    "perfume · Postage",
+    "น้ำหอม · แสตมป์"
+   ],
+   "keywords": [
+    "perfume · Postage",
+    "น้ำหอม · แสตมป์",
+    "Editorial",
+    "แฟชั่น"
+   ],
+   "thumbnail": "sticker-88.svg",
+   "license": "Original project artwork",
+   "file": "sticker-88.svg"
+  },
+  {
+   "id": "sticker-89",
+   "kind": "sticker",
+   "category": 5,
+   "names": [
+    "perfume · Duo",
+    "น้ำหอม · คู่"
+   ],
+   "keywords": [
+    "perfume · Duo",
+    "น้ำหอม · คู่",
+    "Editorial",
+    "แฟชั่น"
+   ],
+   "thumbnail": "sticker-89.svg",
+   "license": "Original project artwork",
+   "file": "sticker-89.svg"
+  },
+  {
+   "id": "frame-20",
+   "kind": "frame",
+   "category": 5,
+   "names": [
+    "Editorial · Gilt",
+    "แฟชั่น · เส้นคู่"
+   ],
+   "keywords": [
+    "Editorial · Gilt",
+    "แฟชั่น · เส้นคู่",
+    "Editorial",
+    "แฟชั่น"
+   ],
+   "thumbnail": "frame-20.svg",
+   "license": "Original project artwork",
+   "file": "frame-20.svg"
+  },
+  {
+   "id": "frame-21",
+   "kind": "frame",
+   "category": 5,
+   "names": [
+    "Editorial · Pearls",
+    "แฟชั่น · ไข่มุก"
+   ],
+   "keywords": [
+    "Editorial · Pearls",
+    "แฟชั่น · ไข่มุก",
+    "Editorial",
+    "แฟชั่น"
+   ],
+   "thumbnail": "frame-21.svg",
+   "license": "Original project artwork",
+   "file": "frame-21.svg"
+  },
+  {
+   "id": "frame-22",
+   "kind": "frame",
+   "category": 5,
+   "names": [
+    "Editorial · Garland",
+    "แฟชั่น · พวงมาลัย"
+   ],
+   "keywords": [
+    "Editorial · Garland",
+    "แฟชั่น · พวงมาลัย",
+    "Editorial",
+    "แฟชั่น"
+   ],
+   "thumbnail": "frame-22.svg",
+   "license": "Original project artwork",
+   "file": "frame-22.svg"
+  },
+  {
+   "id": "frame-23",
+   "kind": "frame",
+   "category": 5,
+   "names": [
+    "Editorial · Cinema",
+    "แฟชั่น · ฟิล์ม"
+   ],
+   "keywords": [
+    "Editorial · Cinema",
+    "แฟชั่น · ฟิล์ม",
+    "Editorial",
+    "แฟชั่น"
+   ],
+   "thumbnail": "frame-23.svg",
+   "license": "Original project artwork",
+   "file": "frame-23.svg"
+  },
+  {
+   "id": "paper-10",
+   "kind": "paper",
+   "category": 5,
+   "names": [
+    "Editorial · Check",
+    "แฟชั่น · หมากรุก"
+   ],
+   "keywords": [
+    "Editorial · Check",
+    "แฟชั่น · หมากรุก",
+    "Editorial",
+    "แฟชั่น"
+   ],
+   "thumbnail": "paper-10.svg",
+   "license": "Original project artwork",
+   "file": "paper-10.svg"
+  },
+  {
+   "id": "style-10",
+   "kind": "style",
+   "category": 5,
+   "names": [
+    "Editorial album",
+    "แฟชั่น อัลบั้ม"
+   ],
+   "keywords": [
+    "Editorial album",
+    "แฟชั่น อัลบั้ม",
+    "Editorial",
+    "แฟชั่น"
+   ],
+   "thumbnail": "style-10.webp",
+   "license": "Original project artwork",
+   "frame": 21,
+   "paper": 10,
+   "sticker": 75,
+   "layout": "duet",
+   "ink": "#44312e",
+   "tone": "#e8e0d7",
+   "file": "style-10.svg"
+  },
+  {
+   "id": "paper-11",
+   "kind": "paper",
+   "category": 5,
+   "names": [
+    "Editorial · Gingham",
+    "แฟชั่น · ลายตาราง"
+   ],
+   "keywords": [
+    "Editorial · Gingham",
+    "แฟชั่น · ลายตาราง",
+    "Editorial",
+    "แฟชั่น"
+   ],
+   "thumbnail": "paper-11.svg",
+   "license": "Original project artwork",
+   "file": "paper-11.svg"
+  },
+  {
+   "id": "style-11",
+   "kind": "style",
+   "category": 5,
+   "names": [
+    "Editorial diary",
+    "แฟชั่น ไดอารี"
+   ],
+   "keywords": [
+    "Editorial diary",
+    "แฟชั่น ไดอารี",
+    "Editorial",
+    "แฟชั่น"
+   ],
+   "thumbnail": "style-11.webp",
+   "license": "Original project artwork",
+   "frame": 22,
+   "paper": 11,
+   "sticker": 82,
+   "layout": "cascade",
+   "ink": "#44312e",
+   "tone": "#e8e0d7",
+   "file": "style-11.svg"
+  },
+  {
+   "id": "sticker-90",
+   "kind": "sticker",
+   "category": 6,
+   "names": [
+    "shell · Cutout",
+    "เปลือกหอย · ไดคัต"
+   ],
+   "keywords": [
+    "shell · Cutout",
+    "เปลือกหอย · ไดคัต",
+    "Pearl & lace",
+    "ไข่มุกและลูกไม้"
+   ],
+   "thumbnail": "sticker-90.svg",
+   "license": "Original project artwork",
+   "file": "sticker-90.svg"
+  },
+  {
+   "id": "sticker-91",
+   "kind": "sticker",
+   "category": 6,
+   "names": [
+    "shell · Seal",
+    "เปลือกหอย · ตราประทับ"
+   ],
+   "keywords": [
+    "shell · Seal",
+    "เปลือกหอย · ตราประทับ",
+    "Pearl & lace",
+    "ไข่มุกและลูกไม้"
+   ],
+   "thumbnail": "sticker-91.svg",
+   "license": "Original project artwork",
+   "file": "sticker-91.svg"
+  },
+  {
+   "id": "sticker-92",
+   "kind": "sticker",
+   "category": 6,
+   "names": [
+    "shell · Washi",
+    "เปลือกหอย · เทป"
+   ],
+   "keywords": [
+    "shell · Washi",
+    "เปลือกหอย · เทป",
+    "Pearl & lace",
+    "ไข่มุกและลูกไม้"
+   ],
+   "thumbnail": "sticker-92.svg",
+   "license": "Original project artwork",
+   "file": "sticker-92.svg"
+  },
+  {
+   "id": "sticker-93",
+   "kind": "sticker",
+   "category": 6,
+   "names": [
+    "shell · Postage",
+    "เปลือกหอย · แสตมป์"
+   ],
+   "keywords": [
+    "shell · Postage",
+    "เปลือกหอย · แสตมป์",
+    "Pearl & lace",
+    "ไข่มุกและลูกไม้"
+   ],
+   "thumbnail": "sticker-93.svg",
+   "license": "Original project artwork",
+   "file": "sticker-93.svg"
+  },
+  {
+   "id": "sticker-94",
+   "kind": "sticker",
+   "category": 6,
+   "names": [
+    "shell · Duo",
+    "เปลือกหอย · คู่"
+   ],
+   "keywords": [
+    "shell · Duo",
+    "เปลือกหอย · คู่",
+    "Pearl & lace",
+    "ไข่มุกและลูกไม้"
+   ],
+   "thumbnail": "sticker-94.svg",
+   "license": "Original project artwork",
+   "file": "sticker-94.svg"
+  },
+  {
+   "id": "sticker-95",
+   "kind": "sticker",
+   "category": 6,
+   "names": [
+    "gem · Cutout",
+    "อัญมณี · ไดคัต"
+   ],
+   "keywords": [
+    "gem · Cutout",
+    "อัญมณี · ไดคัต",
+    "Pearl & lace",
+    "ไข่มุกและลูกไม้"
+   ],
+   "thumbnail": "sticker-95.svg",
+   "license": "Original project artwork",
+   "file": "sticker-95.svg"
+  },
+  {
+   "id": "sticker-96",
+   "kind": "sticker",
+   "category": 6,
+   "names": [
+    "gem · Seal",
+    "อัญมณี · ตราประทับ"
+   ],
+   "keywords": [
+    "gem · Seal",
+    "อัญมณี · ตราประทับ",
+    "Pearl & lace",
+    "ไข่มุกและลูกไม้"
+   ],
+   "thumbnail": "sticker-96.svg",
+   "license": "Original project artwork",
+   "file": "sticker-96.svg"
+  },
+  {
+   "id": "sticker-97",
+   "kind": "sticker",
+   "category": 6,
+   "names": [
+    "gem · Washi",
+    "อัญมณี · เทป"
+   ],
+   "keywords": [
+    "gem · Washi",
+    "อัญมณี · เทป",
+    "Pearl & lace",
+    "ไข่มุกและลูกไม้"
+   ],
+   "thumbnail": "sticker-97.svg",
+   "license": "Original project artwork",
+   "file": "sticker-97.svg"
+  },
+  {
+   "id": "sticker-98",
+   "kind": "sticker",
+   "category": 6,
+   "names": [
+    "gem · Postage",
+    "อัญมณี · แสตมป์"
+   ],
+   "keywords": [
+    "gem · Postage",
+    "อัญมณี · แสตมป์",
+    "Pearl & lace",
+    "ไข่มุกและลูกไม้"
+   ],
+   "thumbnail": "sticker-98.svg",
+   "license": "Original project artwork",
+   "file": "sticker-98.svg"
+  },
+  {
+   "id": "sticker-99",
+   "kind": "sticker",
+   "category": 6,
+   "names": [
+    "gem · Duo",
+    "อัญมณี · คู่"
+   ],
+   "keywords": [
+    "gem · Duo",
+    "อัญมณี · คู่",
+    "Pearl & lace",
+    "ไข่มุกและลูกไม้"
+   ],
+   "thumbnail": "sticker-99.svg",
+   "license": "Original project artwork",
+   "file": "sticker-99.svg"
+  },
+  {
+   "id": "sticker-100",
+   "kind": "sticker",
+   "category": 6,
+   "names": [
+    "crown · Cutout",
+    "มงกุฎ · ไดคัต"
+   ],
+   "keywords": [
+    "crown · Cutout",
+    "มงกุฎ · ไดคัต",
+    "Pearl & lace",
+    "ไข่มุกและลูกไม้"
+   ],
+   "thumbnail": "sticker-100.svg",
+   "license": "Original project artwork",
+   "file": "sticker-100.svg"
+  },
+  {
+   "id": "sticker-101",
+   "kind": "sticker",
+   "category": 6,
+   "names": [
+    "crown · Seal",
+    "มงกุฎ · ตราประทับ"
+   ],
+   "keywords": [
+    "crown · Seal",
+    "มงกุฎ · ตราประทับ",
+    "Pearl & lace",
+    "ไข่มุกและลูกไม้"
+   ],
+   "thumbnail": "sticker-101.svg",
+   "license": "Original project artwork",
+   "file": "sticker-101.svg"
+  },
+  {
+   "id": "sticker-102",
+   "kind": "sticker",
+   "category": 6,
+   "names": [
+    "crown · Washi",
+    "มงกุฎ · เทป"
+   ],
+   "keywords": [
+    "crown · Washi",
+    "มงกุฎ · เทป",
+    "Pearl & lace",
+    "ไข่มุกและลูกไม้"
+   ],
+   "thumbnail": "sticker-102.svg",
+   "license": "Original project artwork",
+   "file": "sticker-102.svg"
+  },
+  {
+   "id": "sticker-103",
+   "kind": "sticker",
+   "category": 6,
+   "names": [
+    "crown · Postage",
+    "มงกุฎ · แสตมป์"
+   ],
+   "keywords": [
+    "crown · Postage",
+    "มงกุฎ · แสตมป์",
+    "Pearl & lace",
+    "ไข่มุกและลูกไม้"
+   ],
+   "thumbnail": "sticker-103.svg",
+   "license": "Original project artwork",
+   "file": "sticker-103.svg"
+  },
+  {
+   "id": "sticker-104",
+   "kind": "sticker",
+   "category": 6,
+   "names": [
+    "crown · Duo",
+    "มงกุฎ · คู่"
+   ],
+   "keywords": [
+    "crown · Duo",
+    "มงกุฎ · คู่",
+    "Pearl & lace",
+    "ไข่มุกและลูกไม้"
+   ],
+   "thumbnail": "sticker-104.svg",
+   "license": "Original project artwork",
+   "file": "sticker-104.svg"
+  },
+  {
+   "id": "frame-24",
+   "kind": "frame",
+   "category": 6,
+   "names": [
+    "Pearl & lace · Gilt",
+    "ไข่มุกและลูกไม้ · เส้นคู่"
+   ],
+   "keywords": [
+    "Pearl & lace · Gilt",
+    "ไข่มุกและลูกไม้ · เส้นคู่",
+    "Pearl & lace",
+    "ไข่มุกและลูกไม้"
+   ],
+   "thumbnail": "frame-24.svg",
+   "license": "Original project artwork",
+   "file": "frame-24.svg"
+  },
+  {
+   "id": "frame-25",
+   "kind": "frame",
+   "category": 6,
+   "names": [
+    "Pearl & lace · Pearls",
+    "ไข่มุกและลูกไม้ · ไข่มุก"
+   ],
+   "keywords": [
+    "Pearl & lace · Pearls",
+    "ไข่มุกและลูกไม้ · ไข่มุก",
+    "Pearl & lace",
+    "ไข่มุกและลูกไม้"
+   ],
+   "thumbnail": "frame-25.svg",
+   "license": "Original project artwork",
+   "file": "frame-25.svg"
+  },
+  {
+   "id": "frame-26",
+   "kind": "frame",
+   "category": 6,
+   "names": [
+    "Pearl & lace · Garland",
+    "ไข่มุกและลูกไม้ · พวงมาลัย"
+   ],
+   "keywords": [
+    "Pearl & lace · Garland",
+    "ไข่มุกและลูกไม้ · พวงมาลัย",
+    "Pearl & lace",
+    "ไข่มุกและลูกไม้"
+   ],
+   "thumbnail": "frame-26.svg",
+   "license": "Original project artwork",
+   "file": "frame-26.svg"
+  },
+  {
+   "id": "frame-27",
+   "kind": "frame",
+   "category": 6,
+   "names": [
+    "Pearl & lace · Cinema",
+    "ไข่มุกและลูกไม้ · ฟิล์ม"
+   ],
+   "keywords": [
+    "Pearl & lace · Cinema",
+    "ไข่มุกและลูกไม้ · ฟิล์ม",
+    "Pearl & lace",
+    "ไข่มุกและลูกไม้"
+   ],
+   "thumbnail": "frame-27.svg",
+   "license": "Original project artwork",
+   "file": "frame-27.svg"
+  },
+  {
+   "id": "paper-12",
+   "kind": "paper",
+   "category": 6,
+   "names": [
+    "Pearl & lace · Paper",
+    "ไข่มุกและลูกไม้ · เนื้อกระดาษ"
+   ],
+   "keywords": [
+    "Pearl & lace · Paper",
+    "ไข่มุกและลูกไม้ · เนื้อกระดาษ",
+    "Pearl & lace",
+    "ไข่มุกและลูกไม้"
+   ],
+   "thumbnail": "paper-12.svg",
+   "license": "Original project artwork",
+   "file": "paper-12.svg"
+  },
+  {
+   "id": "style-12",
+   "kind": "style",
+   "category": 6,
+   "names": [
+    "Pearl & lace album",
+    "ไข่มุกและลูกไม้ อัลบั้ม"
+   ],
+   "keywords": [
+    "Pearl & lace album",
+    "ไข่มุกและลูกไม้ อัลบั้ม",
+    "Pearl & lace",
+    "ไข่มุกและลูกไม้"
+   ],
+   "thumbnail": "style-12.webp",
+   "license": "Original project artwork",
+   "frame": 26,
+   "paper": 12,
+   "sticker": 90,
+   "layout": "grid",
+   "ink": "#77608a",
+   "tone": "#e9e2f1",
+   "file": "style-12.svg"
+  },
+  {
+   "id": "paper-13",
+   "kind": "paper",
+   "category": 6,
+   "names": [
+    "Pearl & lace · Dots",
+    "ไข่มุกและลูกไม้ · จุด"
+   ],
+   "keywords": [
+    "Pearl & lace · Dots",
+    "ไข่มุกและลูกไม้ · จุด",
+    "Pearl & lace",
+    "ไข่มุกและลูกไม้"
+   ],
+   "thumbnail": "paper-13.svg",
+   "license": "Original project artwork",
+   "file": "paper-13.svg"
+  },
+  {
+   "id": "style-13",
+   "kind": "style",
+   "category": 6,
+   "names": [
+    "Pearl & lace diary",
+    "ไข่มุกและลูกไม้ ไดอารี"
+   ],
+   "keywords": [
+    "Pearl & lace diary",
+    "ไข่มุกและลูกไม้ ไดอารี",
+    "Pearl & lace",
+    "ไข่มุกและลูกไม้"
+   ],
+   "thumbnail": "style-13.webp",
+   "license": "Original project artwork",
+   "frame": 27,
+   "paper": 13,
+   "sticker": 97,
+   "layout": "diary",
+   "ink": "#77608a",
+   "tone": "#e9e2f1",
+   "file": "style-13.svg"
+  },
+  {
+   "id": "sticker-105",
+   "kind": "sticker",
+   "category": 7,
+   "names": [
+    "daisy · Cutout",
+    "เดซี · ไดคัต"
+   ],
+   "keywords": [
+    "daisy · Cutout",
+    "เดซี · ไดคัต",
+    "Botanical",
+    "ดอกไม้"
+   ],
+   "thumbnail": "sticker-105.svg",
+   "license": "Original project artwork",
+   "file": "sticker-105.svg"
+  },
+  {
+   "id": "sticker-106",
+   "kind": "sticker",
+   "category": 7,
+   "names": [
+    "daisy · Seal",
+    "เดซี · ตราประทับ"
+   ],
+   "keywords": [
+    "daisy · Seal",
+    "เดซี · ตราประทับ",
+    "Botanical",
+    "ดอกไม้"
+   ],
+   "thumbnail": "sticker-106.svg",
+   "license": "Original project artwork",
+   "file": "sticker-106.svg"
+  },
+  {
+   "id": "sticker-107",
+   "kind": "sticker",
+   "category": 7,
+   "names": [
+    "daisy · Washi",
+    "เดซี · เทป"
+   ],
+   "keywords": [
+    "daisy · Washi",
+    "เดซี · เทป",
+    "Botanical",
+    "ดอกไม้"
+   ],
+   "thumbnail": "sticker-107.svg",
+   "license": "Original project artwork",
+   "file": "sticker-107.svg"
+  },
+  {
+   "id": "sticker-108",
+   "kind": "sticker",
+   "category": 7,
+   "names": [
+    "daisy · Postage",
+    "เดซี · แสตมป์"
+   ],
+   "keywords": [
+    "daisy · Postage",
+    "เดซี · แสตมป์",
+    "Botanical",
+    "ดอกไม้"
+   ],
+   "thumbnail": "sticker-108.svg",
+   "license": "Original project artwork",
+   "file": "sticker-108.svg"
+  },
+  {
+   "id": "sticker-109",
+   "kind": "sticker",
+   "category": 7,
+   "names": [
+    "daisy · Duo",
+    "เดซี · คู่"
+   ],
+   "keywords": [
+    "daisy · Duo",
+    "เดซี · คู่",
+    "Botanical",
+    "ดอกไม้"
+   ],
+   "thumbnail": "sticker-109.svg",
+   "license": "Original project artwork",
+   "file": "sticker-109.svg"
+  },
+  {
+   "id": "sticker-110",
+   "kind": "sticker",
+   "category": 7,
+   "names": [
+    "tulip · Cutout",
+    "ทิวลิป · ไดคัต"
+   ],
+   "keywords": [
+    "tulip · Cutout",
+    "ทิวลิป · ไดคัต",
+    "Botanical",
+    "ดอกไม้"
+   ],
+   "thumbnail": "sticker-110.svg",
+   "license": "Original project artwork",
+   "file": "sticker-110.svg"
+  },
+  {
+   "id": "sticker-111",
+   "kind": "sticker",
+   "category": 7,
+   "names": [
+    "tulip · Seal",
+    "ทิวลิป · ตราประทับ"
+   ],
+   "keywords": [
+    "tulip · Seal",
+    "ทิวลิป · ตราประทับ",
+    "Botanical",
+    "ดอกไม้"
+   ],
+   "thumbnail": "sticker-111.svg",
+   "license": "Original project artwork",
+   "file": "sticker-111.svg"
+  },
+  {
+   "id": "sticker-112",
+   "kind": "sticker",
+   "category": 7,
+   "names": [
+    "tulip · Washi",
+    "ทิวลิป · เทป"
+   ],
+   "keywords": [
+    "tulip · Washi",
+    "ทิวลิป · เทป",
+    "Botanical",
+    "ดอกไม้"
+   ],
+   "thumbnail": "sticker-112.svg",
+   "license": "Original project artwork",
+   "file": "sticker-112.svg"
+  },
+  {
+   "id": "sticker-113",
+   "kind": "sticker",
+   "category": 7,
+   "names": [
+    "tulip · Postage",
+    "ทิวลิป · แสตมป์"
+   ],
+   "keywords": [
+    "tulip · Postage",
+    "ทิวลิป · แสตมป์",
+    "Botanical",
+    "ดอกไม้"
+   ],
+   "thumbnail": "sticker-113.svg",
+   "license": "Original project artwork",
+   "file": "sticker-113.svg"
+  },
+  {
+   "id": "sticker-114",
+   "kind": "sticker",
+   "category": 7,
+   "names": [
+    "tulip · Duo",
+    "ทิวลิป · คู่"
+   ],
+   "keywords": [
+    "tulip · Duo",
+    "ทิวลิป · คู่",
+    "Botanical",
+    "ดอกไม้"
+   ],
+   "thumbnail": "sticker-114.svg",
+   "license": "Original project artwork",
+   "file": "sticker-114.svg"
+  },
+  {
+   "id": "sticker-115",
+   "kind": "sticker",
+   "category": 7,
+   "names": [
+    "leaf · Cutout",
+    "ใบไม้ · ไดคัต"
+   ],
+   "keywords": [
+    "leaf · Cutout",
+    "ใบไม้ · ไดคัต",
+    "Botanical",
+    "ดอกไม้"
+   ],
+   "thumbnail": "sticker-115.svg",
+   "license": "Original project artwork",
+   "file": "sticker-115.svg"
+  },
+  {
+   "id": "sticker-116",
+   "kind": "sticker",
+   "category": 7,
+   "names": [
+    "leaf · Seal",
+    "ใบไม้ · ตราประทับ"
+   ],
+   "keywords": [
+    "leaf · Seal",
+    "ใบไม้ · ตราประทับ",
+    "Botanical",
+    "ดอกไม้"
+   ],
+   "thumbnail": "sticker-116.svg",
+   "license": "Original project artwork",
+   "file": "sticker-116.svg"
+  },
+  {
+   "id": "sticker-117",
+   "kind": "sticker",
+   "category": 7,
+   "names": [
+    "leaf · Washi",
+    "ใบไม้ · เทป"
+   ],
+   "keywords": [
+    "leaf · Washi",
+    "ใบไม้ · เทป",
+    "Botanical",
+    "ดอกไม้"
+   ],
+   "thumbnail": "sticker-117.svg",
+   "license": "Original project artwork",
+   "file": "sticker-117.svg"
+  },
+  {
+   "id": "sticker-118",
+   "kind": "sticker",
+   "category": 7,
+   "names": [
+    "leaf · Postage",
+    "ใบไม้ · แสตมป์"
+   ],
+   "keywords": [
+    "leaf · Postage",
+    "ใบไม้ · แสตมป์",
+    "Botanical",
+    "ดอกไม้"
+   ],
+   "thumbnail": "sticker-118.svg",
+   "license": "Original project artwork",
+   "file": "sticker-118.svg"
+  },
+  {
+   "id": "sticker-119",
+   "kind": "sticker",
+   "category": 7,
+   "names": [
+    "leaf · Duo",
+    "ใบไม้ · คู่"
+   ],
+   "keywords": [
+    "leaf · Duo",
+    "ใบไม้ · คู่",
+    "Botanical",
+    "ดอกไม้"
+   ],
+   "thumbnail": "sticker-119.svg",
+   "license": "Original project artwork",
+   "file": "sticker-119.svg"
+  },
+  {
+   "id": "frame-28",
+   "kind": "frame",
+   "category": 7,
+   "names": [
+    "Botanical · Gilt",
+    "ดอกไม้ · เส้นคู่"
+   ],
+   "keywords": [
+    "Botanical · Gilt",
+    "ดอกไม้ · เส้นคู่",
+    "Botanical",
+    "ดอกไม้"
+   ],
+   "thumbnail": "frame-28.svg",
+   "license": "Original project artwork",
+   "file": "frame-28.svg"
+  },
+  {
+   "id": "frame-29",
+   "kind": "frame",
+   "category": 7,
+   "names": [
+    "Botanical · Pearls",
+    "ดอกไม้ · ไข่มุก"
+   ],
+   "keywords": [
+    "Botanical · Pearls",
+    "ดอกไม้ · ไข่มุก",
+    "Botanical",
+    "ดอกไม้"
+   ],
+   "thumbnail": "frame-29.svg",
+   "license": "Original project artwork",
+   "file": "frame-29.svg"
+  },
+  {
+   "id": "frame-30",
+   "kind": "frame",
+   "category": 7,
+   "names": [
+    "Botanical · Garland",
+    "ดอกไม้ · พวงมาลัย"
+   ],
+   "keywords": [
+    "Botanical · Garland",
+    "ดอกไม้ · พวงมาลัย",
+    "Botanical",
+    "ดอกไม้"
+   ],
+   "thumbnail": "frame-30.svg",
+   "license": "Original project artwork",
+   "file": "frame-30.svg"
+  },
+  {
+   "id": "frame-31",
+   "kind": "frame",
+   "category": 7,
+   "names": [
+    "Botanical · Cinema",
+    "ดอกไม้ · ฟิล์ม"
+   ],
+   "keywords": [
+    "Botanical · Cinema",
+    "ดอกไม้ · ฟิล์ม",
+    "Botanical",
+    "ดอกไม้"
+   ],
+   "thumbnail": "frame-31.svg",
+   "license": "Original project artwork",
+   "file": "frame-31.svg"
+  },
+  {
+   "id": "paper-14",
+   "kind": "paper",
+   "category": 7,
+   "names": [
+    "Botanical · Diamond",
+    "ดอกไม้ · ข้าวหลามตัด"
+   ],
+   "keywords": [
+    "Botanical · Diamond",
+    "ดอกไม้ · ข้าวหลามตัด",
+    "Botanical",
+    "ดอกไม้"
+   ],
+   "thumbnail": "paper-14.svg",
+   "license": "Original project artwork",
+   "file": "paper-14.svg"
+  },
+  {
+   "id": "style-14",
+   "kind": "style",
+   "category": 7,
+   "names": [
+    "Botanical album",
+    "ดอกไม้ อัลบั้ม"
+   ],
+   "keywords": [
+    "Botanical album",
+    "ดอกไม้ อัลบั้ม",
+    "Botanical",
+    "ดอกไม้"
+   ],
+   "thumbnail": "style-14.webp",
+   "license": "Original project artwork",
+   "frame": 31,
+   "paper": 14,
+   "sticker": 105,
+   "layout": "duet",
+   "ink": "#607451",
+   "tone": "#dce6ce",
+   "file": "style-14.svg"
+  },
+  {
+   "id": "paper-15",
+   "kind": "paper",
+   "category": 7,
+   "names": [
+    "Botanical · Pinstripe",
+    "ดอกไม้ · ทางยาว"
+   ],
+   "keywords": [
+    "Botanical · Pinstripe",
+    "ดอกไม้ · ทางยาว",
+    "Botanical",
+    "ดอกไม้"
+   ],
+   "thumbnail": "paper-15.svg",
+   "license": "Original project artwork",
+   "file": "paper-15.svg"
+  },
+  {
+   "id": "style-15",
+   "kind": "style",
+   "category": 7,
+   "names": [
+    "Botanical diary",
+    "ดอกไม้ ไดอารี"
+   ],
+   "keywords": [
+    "Botanical diary",
+    "ดอกไม้ ไดอารี",
+    "Botanical",
+    "ดอกไม้"
+   ],
+   "thumbnail": "style-15.webp",
+   "license": "Original project artwork",
+   "frame": 28,
+   "paper": 15,
+   "sticker": 112,
+   "layout": "cascade",
+   "ink": "#607451",
+   "tone": "#dce6ce",
+   "file": "style-15.svg"
+  },
+  {
+   "id": "sticker-120",
+   "kind": "sticker",
+   "category": 8,
+   "names": [
+    "moon · Cutout",
+    "เดือน · ไดคัต"
+   ],
+   "keywords": [
+    "moon · Cutout",
+    "เดือน · ไดคัต",
+    "Minimal",
+    "เรียบง่าย"
+   ],
+   "thumbnail": "sticker-120.svg",
+   "license": "Original project artwork",
+   "file": "sticker-120.svg"
+  },
+  {
+   "id": "sticker-121",
+   "kind": "sticker",
+   "category": 8,
+   "names": [
+    "moon · Seal",
+    "เดือน · ตราประทับ"
+   ],
+   "keywords": [
+    "moon · Seal",
+    "เดือน · ตราประทับ",
+    "Minimal",
+    "เรียบง่าย"
+   ],
+   "thumbnail": "sticker-121.svg",
+   "license": "Original project artwork",
+   "file": "sticker-121.svg"
+  },
+  {
+   "id": "sticker-122",
+   "kind": "sticker",
+   "category": 8,
+   "names": [
+    "moon · Washi",
+    "เดือน · เทป"
+   ],
+   "keywords": [
+    "moon · Washi",
+    "เดือน · เทป",
+    "Minimal",
+    "เรียบง่าย"
+   ],
+   "thumbnail": "sticker-122.svg",
+   "license": "Original project artwork",
+   "file": "sticker-122.svg"
+  },
+  {
+   "id": "sticker-123",
+   "kind": "sticker",
+   "category": 8,
+   "names": [
+    "moon · Postage",
+    "เดือน · แสตมป์"
+   ],
+   "keywords": [
+    "moon · Postage",
+    "เดือน · แสตมป์",
+    "Minimal",
+    "เรียบง่าย"
+   ],
+   "thumbnail": "sticker-123.svg",
+   "license": "Original project artwork",
+   "file": "sticker-123.svg"
+  },
+  {
+   "id": "sticker-124",
+   "kind": "sticker",
+   "category": 8,
+   "names": [
+    "moon · Duo",
+    "เดือน · คู่"
+   ],
+   "keywords": [
+    "moon · Duo",
+    "เดือน · คู่",
+    "Minimal",
+    "เรียบง่าย"
+   ],
+   "thumbnail": "sticker-124.svg",
+   "license": "Original project artwork",
+   "file": "sticker-124.svg"
+  },
+  {
+   "id": "sticker-125",
+   "kind": "sticker",
+   "category": 8,
+   "names": [
+    "sun · Cutout",
+    "อาทิตย์ · ไดคัต"
+   ],
+   "keywords": [
+    "sun · Cutout",
+    "อาทิตย์ · ไดคัต",
+    "Minimal",
+    "เรียบง่าย"
+   ],
+   "thumbnail": "sticker-125.svg",
+   "license": "Original project artwork",
+   "file": "sticker-125.svg"
+  },
+  {
+   "id": "sticker-126",
+   "kind": "sticker",
+   "category": 8,
+   "names": [
+    "sun · Seal",
+    "อาทิตย์ · ตราประทับ"
+   ],
+   "keywords": [
+    "sun · Seal",
+    "อาทิตย์ · ตราประทับ",
+    "Minimal",
+    "เรียบง่าย"
+   ],
+   "thumbnail": "sticker-126.svg",
+   "license": "Original project artwork",
+   "file": "sticker-126.svg"
+  },
+  {
+   "id": "sticker-127",
+   "kind": "sticker",
+   "category": 8,
+   "names": [
+    "sun · Washi",
+    "อาทิตย์ · เทป"
+   ],
+   "keywords": [
+    "sun · Washi",
+    "อาทิตย์ · เทป",
+    "Minimal",
+    "เรียบง่าย"
+   ],
+   "thumbnail": "sticker-127.svg",
+   "license": "Original project artwork",
+   "file": "sticker-127.svg"
+  },
+  {
+   "id": "sticker-128",
+   "kind": "sticker",
+   "category": 8,
+   "names": [
+    "sun · Postage",
+    "อาทิตย์ · แสตมป์"
+   ],
+   "keywords": [
+    "sun · Postage",
+    "อาทิตย์ · แสตมป์",
+    "Minimal",
+    "เรียบง่าย"
+   ],
+   "thumbnail": "sticker-128.svg",
+   "license": "Original project artwork",
+   "file": "sticker-128.svg"
+  },
+  {
+   "id": "sticker-129",
+   "kind": "sticker",
+   "category": 8,
+   "names": [
+    "sun · Duo",
+    "อาทิตย์ · คู่"
+   ],
+   "keywords": [
+    "sun · Duo",
+    "อาทิตย์ · คู่",
+    "Minimal",
+    "เรียบง่าย"
+   ],
+   "thumbnail": "sticker-129.svg",
+   "license": "Original project artwork",
+   "file": "sticker-129.svg"
+  },
+  {
+   "id": "sticker-130",
+   "kind": "sticker",
+   "category": 8,
+   "names": [
+    "star · Cutout",
+    "ดาว · ไดคัต"
+   ],
+   "keywords": [
+    "star · Cutout",
+    "ดาว · ไดคัต",
+    "Minimal",
+    "เรียบง่าย"
+   ],
+   "thumbnail": "sticker-130.svg",
+   "license": "Original project artwork",
+   "file": "sticker-130.svg"
+  },
+  {
+   "id": "sticker-131",
+   "kind": "sticker",
+   "category": 8,
+   "names": [
+    "star · Seal",
+    "ดาว · ตราประทับ"
+   ],
+   "keywords": [
+    "star · Seal",
+    "ดาว · ตราประทับ",
+    "Minimal",
+    "เรียบง่าย"
+   ],
+   "thumbnail": "sticker-131.svg",
+   "license": "Original project artwork",
+   "file": "sticker-131.svg"
+  },
+  {
+   "id": "sticker-132",
+   "kind": "sticker",
+   "category": 8,
+   "names": [
+    "star · Washi",
+    "ดาว · เทป"
+   ],
+   "keywords": [
+    "star · Washi",
+    "ดาว · เทป",
+    "Minimal",
+    "เรียบง่าย"
+   ],
+   "thumbnail": "sticker-132.svg",
+   "license": "Original project artwork",
+   "file": "sticker-132.svg"
+  },
+  {
+   "id": "sticker-133",
+   "kind": "sticker",
+   "category": 8,
+   "names": [
+    "star · Postage",
+    "ดาว · แสตมป์"
+   ],
+   "keywords": [
+    "star · Postage",
+    "ดาว · แสตมป์",
+    "Minimal",
+    "เรียบง่าย"
+   ],
+   "thumbnail": "sticker-133.svg",
+   "license": "Original project artwork",
+   "file": "sticker-133.svg"
+  },
+  {
+   "id": "sticker-134",
+   "kind": "sticker",
+   "category": 8,
+   "names": [
+    "star · Duo",
+    "ดาว · คู่"
+   ],
+   "keywords": [
+    "star · Duo",
+    "ดาว · คู่",
+    "Minimal",
+    "เรียบง่าย"
+   ],
+   "thumbnail": "sticker-134.svg",
+   "license": "Original project artwork",
+   "file": "sticker-134.svg"
+  },
+  {
+   "id": "frame-32",
+   "kind": "frame",
+   "category": 8,
+   "names": [
+    "Minimal · Gilt",
+    "เรียบง่าย · เส้นคู่"
+   ],
+   "keywords": [
+    "Minimal · Gilt",
+    "เรียบง่าย · เส้นคู่",
+    "Minimal",
+    "เรียบง่าย"
+   ],
+   "thumbnail": "frame-32.svg",
+   "license": "Original project artwork",
+   "file": "frame-32.svg"
+  },
+  {
+   "id": "frame-33",
+   "kind": "frame",
+   "category": 8,
+   "names": [
+    "Minimal · Pearls",
+    "เรียบง่าย · ไข่มุก"
+   ],
+   "keywords": [
+    "Minimal · Pearls",
+    "เรียบง่าย · ไข่มุก",
+    "Minimal",
+    "เรียบง่าย"
+   ],
+   "thumbnail": "frame-33.svg",
+   "license": "Original project artwork",
+   "file": "frame-33.svg"
+  },
+  {
+   "id": "frame-34",
+   "kind": "frame",
+   "category": 8,
+   "names": [
+    "Minimal · Garland",
+    "เรียบง่าย · พวงมาลัย"
+   ],
+   "keywords": [
+    "Minimal · Garland",
+    "เรียบง่าย · พวงมาลัย",
+    "Minimal",
+    "เรียบง่าย"
+   ],
+   "thumbnail": "frame-34.svg",
+   "license": "Original project artwork",
+   "file": "frame-34.svg"
+  },
+  {
+   "id": "frame-35",
+   "kind": "frame",
+   "category": 8,
+   "names": [
+    "Minimal · Cinema",
+    "เรียบง่าย · ฟิล์ม"
+   ],
+   "keywords": [
+    "Minimal · Cinema",
+    "เรียบง่าย · ฟิล์ม",
+    "Minimal",
+    "เรียบง่าย"
+   ],
+   "thumbnail": "frame-35.svg",
+   "license": "Original project artwork",
+   "file": "frame-35.svg"
+  },
+  {
+   "id": "paper-16",
+   "kind": "paper",
+   "category": 8,
+   "names": [
+    "Minimal · Gingham",
+    "เรียบง่าย · ลายตาราง"
+   ],
+   "keywords": [
+    "Minimal · Gingham",
+    "เรียบง่าย · ลายตาราง",
+    "Minimal",
+    "เรียบง่าย"
+   ],
+   "thumbnail": "paper-16.svg",
+   "license": "Original project artwork",
+   "file": "paper-16.svg"
+  },
+  {
+   "id": "style-16",
+   "kind": "style",
+   "category": 8,
+   "names": [
+    "Minimal album",
+    "เรียบง่าย อัลบั้ม"
+   ],
+   "keywords": [
+    "Minimal album",
+    "เรียบง่าย อัลบั้ม",
+    "Minimal",
+    "เรียบง่าย"
+   ],
+   "thumbnail": "style-16.webp",
+   "license": "Original project artwork",
+   "frame": 32,
+   "paper": 16,
+   "sticker": 120,
+   "layout": "grid",
+   "ink": "#486169",
+   "tone": "#e5e9e9",
+   "file": "style-16.svg"
+  },
+  {
+   "id": "paper-17",
+   "kind": "paper",
+   "category": 8,
+   "names": [
+    "Minimal · Motif",
+    "เรียบง่าย · ลายพิมพ์"
+   ],
+   "keywords": [
+    "Minimal · Motif",
+    "เรียบง่าย · ลายพิมพ์",
+    "Minimal",
+    "เรียบง่าย"
+   ],
+   "thumbnail": "paper-17.svg",
+   "license": "Original project artwork",
+   "file": "paper-17.svg"
+  },
+  {
+   "id": "style-17",
+   "kind": "style",
+   "category": 8,
+   "names": [
+    "Minimal diary",
+    "เรียบง่าย ไดอารี"
+   ],
+   "keywords": [
+    "Minimal diary",
+    "เรียบง่าย ไดอารี",
+    "Minimal",
+    "เรียบง่าย"
+   ],
+   "thumbnail": "style-17.webp",
+   "license": "Original project artwork",
+   "frame": 33,
+   "paper": 17,
+   "sticker": 127,
+   "layout": "diary",
+   "ink": "#486169",
+   "tone": "#e5e9e9",
+   "file": "style-17.svg"
+  },
+  {
+   "id": "sticker-135",
+   "kind": "sticker",
+   "category": 9,
+   "names": [
+    "cherry · Cutout",
+    "เชอร์รี · ไดคัต"
+   ],
+   "keywords": [
+    "cherry · Cutout",
+    "เชอร์รี · ไดคัต",
+    "Retro",
+    "เรโทร"
+   ],
+   "thumbnail": "sticker-135.svg",
+   "license": "Original project artwork",
+   "file": "sticker-135.svg"
+  },
+  {
+   "id": "sticker-136",
+   "kind": "sticker",
+   "category": 9,
+   "names": [
+    "cherry · Seal",
+    "เชอร์รี · ตราประทับ"
+   ],
+   "keywords": [
+    "cherry · Seal",
+    "เชอร์รี · ตราประทับ",
+    "Retro",
+    "เรโทร"
+   ],
+   "thumbnail": "sticker-136.svg",
+   "license": "Original project artwork",
+   "file": "sticker-136.svg"
+  },
+  {
+   "id": "sticker-137",
+   "kind": "sticker",
+   "category": 9,
+   "names": [
+    "cherry · Washi",
+    "เชอร์รี · เทป"
+   ],
+   "keywords": [
+    "cherry · Washi",
+    "เชอร์รี · เทป",
+    "Retro",
+    "เรโทร"
+   ],
+   "thumbnail": "sticker-137.svg",
+   "license": "Original project artwork",
+   "file": "sticker-137.svg"
+  },
+  {
+   "id": "sticker-138",
+   "kind": "sticker",
+   "category": 9,
+   "names": [
+    "cherry · Postage",
+    "เชอร์รี · แสตมป์"
+   ],
+   "keywords": [
+    "cherry · Postage",
+    "เชอร์รี · แสตมป์",
+    "Retro",
+    "เรโทร"
+   ],
+   "thumbnail": "sticker-138.svg",
+   "license": "Original project artwork",
+   "file": "sticker-138.svg"
+  },
+  {
+   "id": "sticker-139",
+   "kind": "sticker",
+   "category": 9,
+   "names": [
+    "cherry · Duo",
+    "เชอร์รี · คู่"
+   ],
+   "keywords": [
+    "cherry · Duo",
+    "เชอร์รี · คู่",
+    "Retro",
+    "เรโทร"
+   ],
+   "thumbnail": "sticker-139.svg",
+   "license": "Original project artwork",
+   "file": "sticker-139.svg"
+  },
+  {
+   "id": "sticker-140",
+   "kind": "sticker",
+   "category": 9,
+   "names": [
+    "bolt · Cutout",
+    "สายฟ้า · ไดคัต"
+   ],
+   "keywords": [
+    "bolt · Cutout",
+    "สายฟ้า · ไดคัต",
+    "Retro",
+    "เรโทร"
+   ],
+   "thumbnail": "sticker-140.svg",
+   "license": "Original project artwork",
+   "file": "sticker-140.svg"
+  },
+  {
+   "id": "sticker-141",
+   "kind": "sticker",
+   "category": 9,
+   "names": [
+    "bolt · Seal",
+    "สายฟ้า · ตราประทับ"
+   ],
+   "keywords": [
+    "bolt · Seal",
+    "สายฟ้า · ตราประทับ",
+    "Retro",
+    "เรโทร"
+   ],
+   "thumbnail": "sticker-141.svg",
+   "license": "Original project artwork",
+   "file": "sticker-141.svg"
+  },
+  {
+   "id": "sticker-142",
+   "kind": "sticker",
+   "category": 9,
+   "names": [
+    "bolt · Washi",
+    "สายฟ้า · เทป"
+   ],
+   "keywords": [
+    "bolt · Washi",
+    "สายฟ้า · เทป",
+    "Retro",
+    "เรโทร"
+   ],
+   "thumbnail": "sticker-142.svg",
+   "license": "Original project artwork",
+   "file": "sticker-142.svg"
+  },
+  {
+   "id": "sticker-143",
+   "kind": "sticker",
+   "category": 9,
+   "names": [
+    "bolt · Postage",
+    "สายฟ้า · แสตมป์"
+   ],
+   "keywords": [
+    "bolt · Postage",
+    "สายฟ้า · แสตมป์",
+    "Retro",
+    "เรโทร"
+   ],
+   "thumbnail": "sticker-143.svg",
+   "license": "Original project artwork",
+   "file": "sticker-143.svg"
+  },
+  {
+   "id": "sticker-144",
+   "kind": "sticker",
+   "category": 9,
+   "names": [
+    "bolt · Duo",
+    "สายฟ้า · คู่"
+   ],
+   "keywords": [
+    "bolt · Duo",
+    "สายฟ้า · คู่",
+    "Retro",
+    "เรโทร"
+   ],
+   "thumbnail": "sticker-144.svg",
+   "license": "Original project artwork",
+   "file": "sticker-144.svg"
+  },
+  {
+   "id": "sticker-145",
+   "kind": "sticker",
+   "category": 9,
+   "names": [
+    "peace · Cutout",
+    "สันติ · ไดคัต"
+   ],
+   "keywords": [
+    "peace · Cutout",
+    "สันติ · ไดคัต",
+    "Retro",
+    "เรโทร"
+   ],
+   "thumbnail": "sticker-145.svg",
+   "license": "Original project artwork",
+   "file": "sticker-145.svg"
+  },
+  {
+   "id": "sticker-146",
+   "kind": "sticker",
+   "category": 9,
+   "names": [
+    "peace · Seal",
+    "สันติ · ตราประทับ"
+   ],
+   "keywords": [
+    "peace · Seal",
+    "สันติ · ตราประทับ",
+    "Retro",
+    "เรโทร"
+   ],
+   "thumbnail": "sticker-146.svg",
+   "license": "Original project artwork",
+   "file": "sticker-146.svg"
+  },
+  {
+   "id": "sticker-147",
+   "kind": "sticker",
+   "category": 9,
+   "names": [
+    "peace · Washi",
+    "สันติ · เทป"
+   ],
+   "keywords": [
+    "peace · Washi",
+    "สันติ · เทป",
+    "Retro",
+    "เรโทร"
+   ],
+   "thumbnail": "sticker-147.svg",
+   "license": "Original project artwork",
+   "file": "sticker-147.svg"
+  },
+  {
+   "id": "sticker-148",
+   "kind": "sticker",
+   "category": 9,
+   "names": [
+    "peace · Postage",
+    "สันติ · แสตมป์"
+   ],
+   "keywords": [
+    "peace · Postage",
+    "สันติ · แสตมป์",
+    "Retro",
+    "เรโทร"
+   ],
+   "thumbnail": "sticker-148.svg",
+   "license": "Original project artwork",
+   "file": "sticker-148.svg"
+  },
+  {
+   "id": "sticker-149",
+   "kind": "sticker",
+   "category": 9,
+   "names": [
+    "peace · Duo",
+    "สันติ · คู่"
+   ],
+   "keywords": [
+    "peace · Duo",
+    "สันติ · คู่",
+    "Retro",
+    "เรโทร"
+   ],
+   "thumbnail": "sticker-149.svg",
+   "license": "Original project artwork",
+   "file": "sticker-149.svg"
+  },
+  {
+   "id": "frame-36",
+   "kind": "frame",
+   "category": 9,
+   "names": [
+    "Retro · Gilt",
+    "เรโทร · เส้นคู่"
+   ],
+   "keywords": [
+    "Retro · Gilt",
+    "เรโทร · เส้นคู่",
+    "Retro",
+    "เรโทร"
+   ],
+   "thumbnail": "frame-36.svg",
+   "license": "Original project artwork",
+   "file": "frame-36.svg"
+  },
+  {
+   "id": "frame-37",
+   "kind": "frame",
+   "category": 9,
+   "names": [
+    "Retro · Pearls",
+    "เรโทร · ไข่มุก"
+   ],
+   "keywords": [
+    "Retro · Pearls",
+    "เรโทร · ไข่มุก",
+    "Retro",
+    "เรโทร"
+   ],
+   "thumbnail": "frame-37.svg",
+   "license": "Original project artwork",
+   "file": "frame-37.svg"
+  },
+  {
+   "id": "frame-38",
+   "kind": "frame",
+   "category": 9,
+   "names": [
+    "Retro · Garland",
+    "เรโทร · พวงมาลัย"
+   ],
+   "keywords": [
+    "Retro · Garland",
+    "เรโทร · พวงมาลัย",
+    "Retro",
+    "เรโทร"
+   ],
+   "thumbnail": "frame-38.svg",
+   "license": "Original project artwork",
+   "file": "frame-38.svg"
+  },
+  {
+   "id": "frame-39",
+   "kind": "frame",
+   "category": 9,
+   "names": [
+    "Retro · Cinema",
+    "เรโทร · ฟิล์ม"
+   ],
+   "keywords": [
+    "Retro · Cinema",
+    "เรโทร · ฟิล์ม",
+    "Retro",
+    "เรโทร"
+   ],
+   "thumbnail": "frame-39.svg",
+   "license": "Original project artwork",
+   "file": "frame-39.svg"
+  },
+  {
+   "id": "paper-18",
+   "kind": "paper",
+   "category": 9,
+   "names": [
+    "Retro · Dots",
+    "เรโทร · จุด"
+   ],
+   "keywords": [
+    "Retro · Dots",
+    "เรโทร · จุด",
+    "Retro",
+    "เรโทร"
+   ],
+   "thumbnail": "paper-18.svg",
+   "license": "Original project artwork",
+   "file": "paper-18.svg"
+  },
+  {
+   "id": "style-18",
+   "kind": "style",
+   "category": 9,
+   "names": [
+    "Retro album",
+    "เรโทร อัลบั้ม"
+   ],
+   "keywords": [
+    "Retro album",
+    "เรโทร อัลบั้ม",
+    "Retro",
+    "เรโทร"
+   ],
+   "thumbnail": "style-18.webp",
+   "license": "Original project artwork",
+   "frame": 37,
+   "paper": 18,
+   "sticker": 135,
+   "layout": "duet",
+   "ink": "#b85c35",
+   "tone": "#ffdfaf",
+   "file": "style-18.svg"
+  },
+  {
+   "id": "paper-19",
+   "kind": "paper",
+   "category": 9,
+   "names": [
+    "Retro · Waves",
+    "เรโทร · คลื่น"
+   ],
+   "keywords": [
+    "Retro · Waves",
+    "เรโทร · คลื่น",
+    "Retro",
+    "เรโทร"
+   ],
+   "thumbnail": "paper-19.svg",
+   "license": "Original project artwork",
+   "file": "paper-19.svg"
+  },
+  {
+   "id": "style-19",
+   "kind": "style",
+   "category": 9,
+   "names": [
+    "Retro diary",
+    "เรโทร ไดอารี"
+   ],
+   "keywords": [
+    "Retro diary",
+    "เรโทร ไดอารี",
+    "Retro",
+    "เรโทร"
+   ],
+   "thumbnail": "style-19.webp",
+   "license": "Original project artwork",
+   "frame": 38,
+   "paper": 19,
+   "sticker": 142,
+   "layout": "cascade",
+   "ink": "#b85c35",
+   "tone": "#ffdfaf",
+   "file": "style-19.svg"
+  },
+  {
+   "id": "sticker-150",
+   "kind": "sticker",
+   "category": 10,
+   "names": [
+    "ring · Cutout",
+    "แหวน · ไดคัต"
+   ],
+   "keywords": [
+    "ring · Cutout",
+    "แหวน · ไดคัต",
+    "Anniversary",
+    "วันครบรอบ"
+   ],
+   "thumbnail": "sticker-150.svg",
+   "license": "Original project artwork",
+   "file": "sticker-150.svg"
+  },
+  {
+   "id": "sticker-151",
+   "kind": "sticker",
+   "category": 10,
+   "names": [
+    "ring · Seal",
+    "แหวน · ตราประทับ"
+   ],
+   "keywords": [
+    "ring · Seal",
+    "แหวน · ตราประทับ",
+    "Anniversary",
+    "วันครบรอบ"
+   ],
+   "thumbnail": "sticker-151.svg",
+   "license": "Original project artwork",
+   "file": "sticker-151.svg"
+  },
+  {
+   "id": "sticker-152",
+   "kind": "sticker",
+   "category": 10,
+   "names": [
+    "ring · Washi",
+    "แหวน · เทป"
+   ],
+   "keywords": [
+    "ring · Washi",
+    "แหวน · เทป",
+    "Anniversary",
+    "วันครบรอบ"
+   ],
+   "thumbnail": "sticker-152.svg",
+   "license": "Original project artwork",
+   "file": "sticker-152.svg"
+  },
+  {
+   "id": "sticker-153",
+   "kind": "sticker",
+   "category": 10,
+   "names": [
+    "ring · Postage",
+    "แหวน · แสตมป์"
+   ],
+   "keywords": [
+    "ring · Postage",
+    "แหวน · แสตมป์",
+    "Anniversary",
+    "วันครบรอบ"
+   ],
+   "thumbnail": "sticker-153.svg",
+   "license": "Original project artwork",
+   "file": "sticker-153.svg"
+  },
+  {
+   "id": "sticker-154",
+   "kind": "sticker",
+   "category": 10,
+   "names": [
+    "ring · Duo",
+    "แหวน · คู่"
+   ],
+   "keywords": [
+    "ring · Duo",
+    "แหวน · คู่",
+    "Anniversary",
+    "วันครบรอบ"
+   ],
+   "thumbnail": "sticker-154.svg",
+   "license": "Original project artwork",
+   "file": "sticker-154.svg"
+  },
+  {
+   "id": "sticker-155",
+   "kind": "sticker",
+   "category": 10,
+   "names": [
+    "calendar · Cutout",
+    "ปฏิทิน · ไดคัต"
+   ],
+   "keywords": [
+    "calendar · Cutout",
+    "ปฏิทิน · ไดคัต",
+    "Anniversary",
+    "วันครบรอบ"
+   ],
+   "thumbnail": "sticker-155.svg",
+   "license": "Original project artwork",
+   "file": "sticker-155.svg"
+  },
+  {
+   "id": "sticker-156",
+   "kind": "sticker",
+   "category": 10,
+   "names": [
+    "calendar · Seal",
+    "ปฏิทิน · ตราประทับ"
+   ],
+   "keywords": [
+    "calendar · Seal",
+    "ปฏิทิน · ตราประทับ",
+    "Anniversary",
+    "วันครบรอบ"
+   ],
+   "thumbnail": "sticker-156.svg",
+   "license": "Original project artwork",
+   "file": "sticker-156.svg"
+  },
+  {
+   "id": "sticker-157",
+   "kind": "sticker",
+   "category": 10,
+   "names": [
+    "calendar · Washi",
+    "ปฏิทิน · เทป"
+   ],
+   "keywords": [
+    "calendar · Washi",
+    "ปฏิทิน · เทป",
+    "Anniversary",
+    "วันครบรอบ"
+   ],
+   "thumbnail": "sticker-157.svg",
+   "license": "Original project artwork",
+   "file": "sticker-157.svg"
+  },
+  {
+   "id": "sticker-158",
+   "kind": "sticker",
+   "category": 10,
+   "names": [
+    "calendar · Postage",
+    "ปฏิทิน · แสตมป์"
+   ],
+   "keywords": [
+    "calendar · Postage",
+    "ปฏิทิน · แสตมป์",
+    "Anniversary",
+    "วันครบรอบ"
+   ],
+   "thumbnail": "sticker-158.svg",
+   "license": "Original project artwork",
+   "file": "sticker-158.svg"
+  },
+  {
+   "id": "sticker-159",
+   "kind": "sticker",
+   "category": 10,
+   "names": [
+    "calendar · Duo",
+    "ปฏิทิน · คู่"
+   ],
+   "keywords": [
+    "calendar · Duo",
+    "ปฏิทิน · คู่",
+    "Anniversary",
+    "วันครบรอบ"
+   ],
+   "thumbnail": "sticker-159.svg",
+   "license": "Original project artwork",
+   "file": "sticker-159.svg"
+  },
+  {
+   "id": "sticker-160",
+   "kind": "sticker",
+   "category": 10,
+   "names": [
+    "toast · Cutout",
+    "แก้ว · ไดคัต"
+   ],
+   "keywords": [
+    "toast · Cutout",
+    "แก้ว · ไดคัต",
+    "Anniversary",
+    "วันครบรอบ"
+   ],
+   "thumbnail": "sticker-160.svg",
+   "license": "Original project artwork",
+   "file": "sticker-160.svg"
+  },
+  {
+   "id": "sticker-161",
+   "kind": "sticker",
+   "category": 10,
+   "names": [
+    "toast · Seal",
+    "แก้ว · ตราประทับ"
+   ],
+   "keywords": [
+    "toast · Seal",
+    "แก้ว · ตราประทับ",
+    "Anniversary",
+    "วันครบรอบ"
+   ],
+   "thumbnail": "sticker-161.svg",
+   "license": "Original project artwork",
+   "file": "sticker-161.svg"
+  },
+  {
+   "id": "sticker-162",
+   "kind": "sticker",
+   "category": 10,
+   "names": [
+    "toast · Washi",
+    "แก้ว · เทป"
+   ],
+   "keywords": [
+    "toast · Washi",
+    "แก้ว · เทป",
+    "Anniversary",
+    "วันครบรอบ"
+   ],
+   "thumbnail": "sticker-162.svg",
+   "license": "Original project artwork",
+   "file": "sticker-162.svg"
+  },
+  {
+   "id": "sticker-163",
+   "kind": "sticker",
+   "category": 10,
+   "names": [
+    "toast · Postage",
+    "แก้ว · แสตมป์"
+   ],
+   "keywords": [
+    "toast · Postage",
+    "แก้ว · แสตมป์",
+    "Anniversary",
+    "วันครบรอบ"
+   ],
+   "thumbnail": "sticker-163.svg",
+   "license": "Original project artwork",
+   "file": "sticker-163.svg"
+  },
+  {
+   "id": "sticker-164",
+   "kind": "sticker",
+   "category": 10,
+   "names": [
+    "toast · Duo",
+    "แก้ว · คู่"
+   ],
+   "keywords": [
+    "toast · Duo",
+    "แก้ว · คู่",
+    "Anniversary",
+    "วันครบรอบ"
+   ],
+   "thumbnail": "sticker-164.svg",
+   "license": "Original project artwork",
+   "file": "sticker-164.svg"
+  },
+  {
+   "id": "frame-40",
+   "kind": "frame",
+   "category": 10,
+   "names": [
+    "Anniversary · Gilt",
+    "วันครบรอบ · เส้นคู่"
+   ],
+   "keywords": [
+    "Anniversary · Gilt",
+    "วันครบรอบ · เส้นคู่",
+    "Anniversary",
+    "วันครบรอบ"
+   ],
+   "thumbnail": "frame-40.svg",
+   "license": "Original project artwork",
+   "file": "frame-40.svg"
+  },
+  {
+   "id": "frame-41",
+   "kind": "frame",
+   "category": 10,
+   "names": [
+    "Anniversary · Pearls",
+    "วันครบรอบ · ไข่มุก"
+   ],
+   "keywords": [
+    "Anniversary · Pearls",
+    "วันครบรอบ · ไข่มุก",
+    "Anniversary",
+    "วันครบรอบ"
+   ],
+   "thumbnail": "frame-41.svg",
+   "license": "Original project artwork",
+   "file": "frame-41.svg"
+  },
+  {
+   "id": "frame-42",
+   "kind": "frame",
+   "category": 10,
+   "names": [
+    "Anniversary · Garland",
+    "วันครบรอบ · พวงมาลัย"
+   ],
+   "keywords": [
+    "Anniversary · Garland",
+    "วันครบรอบ · พวงมาลัย",
+    "Anniversary",
+    "วันครบรอบ"
+   ],
+   "thumbnail": "frame-42.svg",
+   "license": "Original project artwork",
+   "file": "frame-42.svg"
+  },
+  {
+   "id": "frame-43",
+   "kind": "frame",
+   "category": 10,
+   "names": [
+    "Anniversary · Cinema",
+    "วันครบรอบ · ฟิล์ม"
+   ],
+   "keywords": [
+    "Anniversary · Cinema",
+    "วันครบรอบ · ฟิล์ม",
+    "Anniversary",
+    "วันครบรอบ"
+   ],
+   "thumbnail": "frame-43.svg",
+   "license": "Original project artwork",
+   "file": "frame-43.svg"
+  },
+  {
+   "id": "paper-20",
+   "kind": "paper",
+   "category": 10,
+   "names": [
+    "Anniversary · Pinstripe",
+    "วันครบรอบ · ทางยาว"
+   ],
+   "keywords": [
+    "Anniversary · Pinstripe",
+    "วันครบรอบ · ทางยาว",
+    "Anniversary",
+    "วันครบรอบ"
+   ],
+   "thumbnail": "paper-20.svg",
+   "license": "Original project artwork",
+   "file": "paper-20.svg"
+  },
+  {
+   "id": "style-20",
+   "kind": "style",
+   "category": 10,
+   "names": [
+    "Anniversary album",
+    "วันครบรอบ อัลบั้ม"
+   ],
+   "keywords": [
+    "Anniversary album",
+    "วันครบรอบ อัลบั้ม",
+    "Anniversary",
+    "วันครบรอบ"
+   ],
+   "thumbnail": "style-20.webp",
+   "license": "Original project artwork",
+   "frame": 42,
+   "paper": 20,
+   "sticker": 150,
+   "layout": "grid",
+   "ink": "#9e703c",
+   "tone": "#f4dbbb",
+   "file": "style-20.svg"
+  },
+  {
+   "id": "paper-21",
+   "kind": "paper",
+   "category": 10,
+   "names": [
+    "Anniversary · Check",
+    "วันครบรอบ · หมากรุก"
+   ],
+   "keywords": [
+    "Anniversary · Check",
+    "วันครบรอบ · หมากรุก",
+    "Anniversary",
+    "วันครบรอบ"
+   ],
+   "thumbnail": "paper-21.svg",
+   "license": "Original project artwork",
+   "file": "paper-21.svg"
+  },
+  {
+   "id": "style-21",
+   "kind": "style",
+   "category": 10,
+   "names": [
+    "Anniversary diary",
+    "วันครบรอบ ไดอารี"
+   ],
+   "keywords": [
+    "Anniversary diary",
+    "วันครบรอบ ไดอารี",
+    "Anniversary",
+    "วันครบรอบ"
+   ],
+   "thumbnail": "style-21.webp",
+   "license": "Original project artwork",
+   "frame": 43,
+   "paper": 21,
+   "sticker": 157,
+   "layout": "diary",
+   "ink": "#9e703c",
+   "tone": "#f4dbbb",
+   "file": "style-21.svg"
+  },
+  {
+   "id": "sticker-165",
+   "kind": "sticker",
+   "category": 11,
+   "names": [
+    "cake · Cutout",
+    "เค้ก · ไดคัต"
+   ],
+   "keywords": [
+    "cake · Cutout",
+    "เค้ก · ไดคัต",
+    "Birthday",
+    "วันเกิด"
+   ],
+   "thumbnail": "sticker-165.svg",
+   "license": "Original project artwork",
+   "file": "sticker-165.svg"
+  },
+  {
+   "id": "sticker-166",
+   "kind": "sticker",
+   "category": 11,
+   "names": [
+    "cake · Seal",
+    "เค้ก · ตราประทับ"
+   ],
+   "keywords": [
+    "cake · Seal",
+    "เค้ก · ตราประทับ",
+    "Birthday",
+    "วันเกิด"
+   ],
+   "thumbnail": "sticker-166.svg",
+   "license": "Original project artwork",
+   "file": "sticker-166.svg"
+  },
+  {
+   "id": "sticker-167",
+   "kind": "sticker",
+   "category": 11,
+   "names": [
+    "cake · Washi",
+    "เค้ก · เทป"
+   ],
+   "keywords": [
+    "cake · Washi",
+    "เค้ก · เทป",
+    "Birthday",
+    "วันเกิด"
+   ],
+   "thumbnail": "sticker-167.svg",
+   "license": "Original project artwork",
+   "file": "sticker-167.svg"
+  },
+  {
+   "id": "sticker-168",
+   "kind": "sticker",
+   "category": 11,
+   "names": [
+    "cake · Postage",
+    "เค้ก · แสตมป์"
+   ],
+   "keywords": [
+    "cake · Postage",
+    "เค้ก · แสตมป์",
+    "Birthday",
+    "วันเกิด"
+   ],
+   "thumbnail": "sticker-168.svg",
+   "license": "Original project artwork",
+   "file": "sticker-168.svg"
+  },
+  {
+   "id": "sticker-169",
+   "kind": "sticker",
+   "category": 11,
+   "names": [
+    "cake · Duo",
+    "เค้ก · คู่"
+   ],
+   "keywords": [
+    "cake · Duo",
+    "เค้ก · คู่",
+    "Birthday",
+    "วันเกิด"
+   ],
+   "thumbnail": "sticker-169.svg",
+   "license": "Original project artwork",
+   "file": "sticker-169.svg"
+  },
+  {
+   "id": "sticker-170",
+   "kind": "sticker",
+   "category": 11,
+   "names": [
+    "gift · Cutout",
+    "ของขวัญ · ไดคัต"
+   ],
+   "keywords": [
+    "gift · Cutout",
+    "ของขวัญ · ไดคัต",
+    "Birthday",
+    "วันเกิด"
+   ],
+   "thumbnail": "sticker-170.svg",
+   "license": "Original project artwork",
+   "file": "sticker-170.svg"
+  },
+  {
+   "id": "sticker-171",
+   "kind": "sticker",
+   "category": 11,
+   "names": [
+    "gift · Seal",
+    "ของขวัญ · ตราประทับ"
+   ],
+   "keywords": [
+    "gift · Seal",
+    "ของขวัญ · ตราประทับ",
+    "Birthday",
+    "วันเกิด"
+   ],
+   "thumbnail": "sticker-171.svg",
+   "license": "Original project artwork",
+   "file": "sticker-171.svg"
+  },
+  {
+   "id": "sticker-172",
+   "kind": "sticker",
+   "category": 11,
+   "names": [
+    "gift · Washi",
+    "ของขวัญ · เทป"
+   ],
+   "keywords": [
+    "gift · Washi",
+    "ของขวัญ · เทป",
+    "Birthday",
+    "วันเกิด"
+   ],
+   "thumbnail": "sticker-172.svg",
+   "license": "Original project artwork",
+   "file": "sticker-172.svg"
+  },
+  {
+   "id": "sticker-173",
+   "kind": "sticker",
+   "category": 11,
+   "names": [
+    "gift · Postage",
+    "ของขวัญ · แสตมป์"
+   ],
+   "keywords": [
+    "gift · Postage",
+    "ของขวัญ · แสตมป์",
+    "Birthday",
+    "วันเกิด"
+   ],
+   "thumbnail": "sticker-173.svg",
+   "license": "Original project artwork",
+   "file": "sticker-173.svg"
+  },
+  {
+   "id": "sticker-174",
+   "kind": "sticker",
+   "category": 11,
+   "names": [
+    "gift · Duo",
+    "ของขวัญ · คู่"
+   ],
+   "keywords": [
+    "gift · Duo",
+    "ของขวัญ · คู่",
+    "Birthday",
+    "วันเกิด"
+   ],
+   "thumbnail": "sticker-174.svg",
+   "license": "Original project artwork",
+   "file": "sticker-174.svg"
+  },
+  {
+   "id": "sticker-175",
+   "kind": "sticker",
+   "category": 11,
+   "names": [
+    "balloon · Cutout",
+    "ลูกโป่ง · ไดคัต"
+   ],
+   "keywords": [
+    "balloon · Cutout",
+    "ลูกโป่ง · ไดคัต",
+    "Birthday",
+    "วันเกิด"
+   ],
+   "thumbnail": "sticker-175.svg",
+   "license": "Original project artwork",
+   "file": "sticker-175.svg"
+  },
+  {
+   "id": "sticker-176",
+   "kind": "sticker",
+   "category": 11,
+   "names": [
+    "balloon · Seal",
+    "ลูกโป่ง · ตราประทับ"
+   ],
+   "keywords": [
+    "balloon · Seal",
+    "ลูกโป่ง · ตราประทับ",
+    "Birthday",
+    "วันเกิด"
+   ],
+   "thumbnail": "sticker-176.svg",
+   "license": "Original project artwork",
+   "file": "sticker-176.svg"
+  },
+  {
+   "id": "sticker-177",
+   "kind": "sticker",
+   "category": 11,
+   "names": [
+    "balloon · Washi",
+    "ลูกโป่ง · เทป"
+   ],
+   "keywords": [
+    "balloon · Washi",
+    "ลูกโป่ง · เทป",
+    "Birthday",
+    "วันเกิด"
+   ],
+   "thumbnail": "sticker-177.svg",
+   "license": "Original project artwork",
+   "file": "sticker-177.svg"
+  },
+  {
+   "id": "sticker-178",
+   "kind": "sticker",
+   "category": 11,
+   "names": [
+    "balloon · Postage",
+    "ลูกโป่ง · แสตมป์"
+   ],
+   "keywords": [
+    "balloon · Postage",
+    "ลูกโป่ง · แสตมป์",
+    "Birthday",
+    "วันเกิด"
+   ],
+   "thumbnail": "sticker-178.svg",
+   "license": "Original project artwork",
+   "file": "sticker-178.svg"
+  },
+  {
+   "id": "sticker-179",
+   "kind": "sticker",
+   "category": 11,
+   "names": [
+    "balloon · Duo",
+    "ลูกโป่ง · คู่"
+   ],
+   "keywords": [
+    "balloon · Duo",
+    "ลูกโป่ง · คู่",
+    "Birthday",
+    "วันเกิด"
+   ],
+   "thumbnail": "sticker-179.svg",
+   "license": "Original project artwork",
+   "file": "sticker-179.svg"
+  },
+  {
+   "id": "frame-44",
+   "kind": "frame",
+   "category": 11,
+   "names": [
+    "Birthday · Gilt",
+    "วันเกิด · เส้นคู่"
+   ],
+   "keywords": [
+    "Birthday · Gilt",
+    "วันเกิด · เส้นคู่",
+    "Birthday",
+    "วันเกิด"
+   ],
+   "thumbnail": "frame-44.svg",
+   "license": "Original project artwork",
+   "file": "frame-44.svg"
+  },
+  {
+   "id": "frame-45",
+   "kind": "frame",
+   "category": 11,
+   "names": [
+    "Birthday · Pearls",
+    "วันเกิด · ไข่มุก"
+   ],
+   "keywords": [
+    "Birthday · Pearls",
+    "วันเกิด · ไข่มุก",
+    "Birthday",
+    "วันเกิด"
+   ],
+   "thumbnail": "frame-45.svg",
+   "license": "Original project artwork",
+   "file": "frame-45.svg"
+  },
+  {
+   "id": "frame-46",
+   "kind": "frame",
+   "category": 11,
+   "names": [
+    "Birthday · Garland",
+    "วันเกิด · พวงมาลัย"
+   ],
+   "keywords": [
+    "Birthday · Garland",
+    "วันเกิด · พวงมาลัย",
+    "Birthday",
+    "วันเกิด"
+   ],
+   "thumbnail": "frame-46.svg",
+   "license": "Original project artwork",
+   "file": "frame-46.svg"
+  },
+  {
+   "id": "frame-47",
+   "kind": "frame",
+   "category": 11,
+   "names": [
+    "Birthday · Cinema",
+    "วันเกิด · ฟิล์ม"
+   ],
+   "keywords": [
+    "Birthday · Cinema",
+    "วันเกิด · ฟิล์ม",
+    "Birthday",
+    "วันเกิด"
+   ],
+   "thumbnail": "frame-47.svg",
+   "license": "Original project artwork",
+   "file": "frame-47.svg"
+  },
+  {
+   "id": "paper-22",
+   "kind": "paper",
+   "category": 11,
+   "names": [
+    "Birthday · Motif",
+    "วันเกิด · ลายพิมพ์"
+   ],
+   "keywords": [
+    "Birthday · Motif",
+    "วันเกิด · ลายพิมพ์",
+    "Birthday",
+    "วันเกิด"
+   ],
+   "thumbnail": "paper-22.svg",
+   "license": "Original project artwork",
+   "file": "paper-22.svg"
+  },
+  {
+   "id": "style-22",
+   "kind": "style",
+   "category": 11,
+   "names": [
+    "Birthday album",
+    "วันเกิด อัลบั้ม"
+   ],
+   "keywords": [
+    "Birthday album",
+    "วันเกิด อัลบั้ม",
+    "Birthday",
+    "วันเกิด"
+   ],
+   "thumbnail": "style-22.webp",
+   "license": "Original project artwork",
+   "frame": 47,
+   "paper": 22,
+   "sticker": 165,
+   "layout": "duet",
+   "ink": "#ad5988",
+   "tone": "#f6dcef",
+   "file": "style-22.svg"
+  },
+  {
+   "id": "paper-23",
+   "kind": "paper",
+   "category": 11,
+   "names": [
+    "Birthday · Paper",
+    "วันเกิด · เนื้อกระดาษ"
+   ],
+   "keywords": [
+    "Birthday · Paper",
+    "วันเกิด · เนื้อกระดาษ",
+    "Birthday",
+    "วันเกิด"
+   ],
+   "thumbnail": "paper-23.svg",
+   "license": "Original project artwork",
+   "file": "paper-23.svg"
+  },
+  {
+   "id": "style-23",
+   "kind": "style",
+   "category": 11,
+   "names": [
+    "Birthday diary",
+    "วันเกิด ไดอารี"
+   ],
+   "keywords": [
+    "Birthday diary",
+    "วันเกิด ไดอารี",
+    "Birthday",
+    "วันเกิด"
+   ],
+   "thumbnail": "style-23.webp",
+   "license": "Original project artwork",
+   "frame": 44,
+   "paper": 23,
+   "sticker": 172,
+   "layout": "cascade",
+   "ink": "#ad5988",
+   "tone": "#f6dcef",
+   "file": "style-23.svg"
+  },
+  {
+   "id": "sticker-180",
+   "kind": "sticker",
+   "category": 12,
+   "names": [
+    "smile · Cutout",
+    "ยิ้ม · ไดคัต"
+   ],
+   "keywords": [
+    "smile · Cutout",
+    "ยิ้ม · ไดคัต",
+    "Friendship",
+    "เพื่อน"
+   ],
+   "thumbnail": "sticker-180.svg",
+   "license": "Original project artwork",
+   "file": "sticker-180.svg"
+  },
+  {
+   "id": "sticker-181",
+   "kind": "sticker",
+   "category": 12,
+   "names": [
+    "smile · Seal",
+    "ยิ้ม · ตราประทับ"
+   ],
+   "keywords": [
+    "smile · Seal",
+    "ยิ้ม · ตราประทับ",
+    "Friendship",
+    "เพื่อน"
+   ],
+   "thumbnail": "sticker-181.svg",
+   "license": "Original project artwork",
+   "file": "sticker-181.svg"
+  },
+  {
+   "id": "sticker-182",
+   "kind": "sticker",
+   "category": 12,
+   "names": [
+    "smile · Washi",
+    "ยิ้ม · เทป"
+   ],
+   "keywords": [
+    "smile · Washi",
+    "ยิ้ม · เทป",
+    "Friendship",
+    "เพื่อน"
+   ],
+   "thumbnail": "sticker-182.svg",
+   "license": "Original project artwork",
+   "file": "sticker-182.svg"
+  },
+  {
+   "id": "sticker-183",
+   "kind": "sticker",
+   "category": 12,
+   "names": [
+    "smile · Postage",
+    "ยิ้ม · แสตมป์"
+   ],
+   "keywords": [
+    "smile · Postage",
+    "ยิ้ม · แสตมป์",
+    "Friendship",
+    "เพื่อน"
+   ],
+   "thumbnail": "sticker-183.svg",
+   "license": "Original project artwork",
+   "file": "sticker-183.svg"
+  },
+  {
+   "id": "sticker-184",
+   "kind": "sticker",
+   "category": 12,
+   "names": [
+    "smile · Duo",
+    "ยิ้ม · คู่"
+   ],
+   "keywords": [
+    "smile · Duo",
+    "ยิ้ม · คู่",
+    "Friendship",
+    "เพื่อน"
+   ],
+   "thumbnail": "sticker-184.svg",
+   "license": "Original project artwork",
+   "file": "sticker-184.svg"
+  },
+  {
+   "id": "sticker-185",
+   "kind": "sticker",
+   "category": 12,
+   "names": [
+    "cloud · Cutout",
+    "เมฆ · ไดคัต"
+   ],
+   "keywords": [
+    "cloud · Cutout",
+    "เมฆ · ไดคัต",
+    "Friendship",
+    "เพื่อน"
+   ],
+   "thumbnail": "sticker-185.svg",
+   "license": "Original project artwork",
+   "file": "sticker-185.svg"
+  },
+  {
+   "id": "sticker-186",
+   "kind": "sticker",
+   "category": 12,
+   "names": [
+    "cloud · Seal",
+    "เมฆ · ตราประทับ"
+   ],
+   "keywords": [
+    "cloud · Seal",
+    "เมฆ · ตราประทับ",
+    "Friendship",
+    "เพื่อน"
+   ],
+   "thumbnail": "sticker-186.svg",
+   "license": "Original project artwork",
+   "file": "sticker-186.svg"
+  },
+  {
+   "id": "sticker-187",
+   "kind": "sticker",
+   "category": 12,
+   "names": [
+    "cloud · Washi",
+    "เมฆ · เทป"
+   ],
+   "keywords": [
+    "cloud · Washi",
+    "เมฆ · เทป",
+    "Friendship",
+    "เพื่อน"
+   ],
+   "thumbnail": "sticker-187.svg",
+   "license": "Original project artwork",
+   "file": "sticker-187.svg"
+  },
+  {
+   "id": "sticker-188",
+   "kind": "sticker",
+   "category": 12,
+   "names": [
+    "cloud · Postage",
+    "เมฆ · แสตมป์"
+   ],
+   "keywords": [
+    "cloud · Postage",
+    "เมฆ · แสตมป์",
+    "Friendship",
+    "เพื่อน"
+   ],
+   "thumbnail": "sticker-188.svg",
+   "license": "Original project artwork",
+   "file": "sticker-188.svg"
+  },
+  {
+   "id": "sticker-189",
+   "kind": "sticker",
+   "category": 12,
+   "names": [
+    "cloud · Duo",
+    "เมฆ · คู่"
+   ],
+   "keywords": [
+    "cloud · Duo",
+    "เมฆ · คู่",
+    "Friendship",
+    "เพื่อน"
+   ],
+   "thumbnail": "sticker-189.svg",
+   "license": "Original project artwork",
+   "file": "sticker-189.svg"
+  },
+  {
+   "id": "sticker-190",
+   "kind": "sticker",
+   "category": 12,
+   "names": [
+    "coffee · Cutout",
+    "กาแฟ · ไดคัต"
+   ],
+   "keywords": [
+    "coffee · Cutout",
+    "กาแฟ · ไดคัต",
+    "Friendship",
+    "เพื่อน"
+   ],
+   "thumbnail": "sticker-190.svg",
+   "license": "Original project artwork",
+   "file": "sticker-190.svg"
+  },
+  {
+   "id": "sticker-191",
+   "kind": "sticker",
+   "category": 12,
+   "names": [
+    "coffee · Seal",
+    "กาแฟ · ตราประทับ"
+   ],
+   "keywords": [
+    "coffee · Seal",
+    "กาแฟ · ตราประทับ",
+    "Friendship",
+    "เพื่อน"
+   ],
+   "thumbnail": "sticker-191.svg",
+   "license": "Original project artwork",
+   "file": "sticker-191.svg"
+  },
+  {
+   "id": "sticker-192",
+   "kind": "sticker",
+   "category": 12,
+   "names": [
+    "coffee · Washi",
+    "กาแฟ · เทป"
+   ],
+   "keywords": [
+    "coffee · Washi",
+    "กาแฟ · เทป",
+    "Friendship",
+    "เพื่อน"
+   ],
+   "thumbnail": "sticker-192.svg",
+   "license": "Original project artwork",
+   "file": "sticker-192.svg"
+  },
+  {
+   "id": "sticker-193",
+   "kind": "sticker",
+   "category": 12,
+   "names": [
+    "coffee · Postage",
+    "กาแฟ · แสตมป์"
+   ],
+   "keywords": [
+    "coffee · Postage",
+    "กาแฟ · แสตมป์",
+    "Friendship",
+    "เพื่อน"
+   ],
+   "thumbnail": "sticker-193.svg",
+   "license": "Original project artwork",
+   "file": "sticker-193.svg"
+  },
+  {
+   "id": "sticker-194",
+   "kind": "sticker",
+   "category": 12,
+   "names": [
+    "coffee · Duo",
+    "กาแฟ · คู่"
+   ],
+   "keywords": [
+    "coffee · Duo",
+    "กาแฟ · คู่",
+    "Friendship",
+    "เพื่อน"
+   ],
+   "thumbnail": "sticker-194.svg",
+   "license": "Original project artwork",
+   "file": "sticker-194.svg"
+  },
+  {
+   "id": "frame-48",
+   "kind": "frame",
+   "category": 12,
+   "names": [
+    "Friendship · Gilt",
+    "เพื่อน · เส้นคู่"
+   ],
+   "keywords": [
+    "Friendship · Gilt",
+    "เพื่อน · เส้นคู่",
+    "Friendship",
+    "เพื่อน"
+   ],
+   "thumbnail": "frame-48.svg",
+   "license": "Original project artwork",
+   "file": "frame-48.svg"
+  },
+  {
+   "id": "frame-49",
+   "kind": "frame",
+   "category": 12,
+   "names": [
+    "Friendship · Pearls",
+    "เพื่อน · ไข่มุก"
+   ],
+   "keywords": [
+    "Friendship · Pearls",
+    "เพื่อน · ไข่มุก",
+    "Friendship",
+    "เพื่อน"
+   ],
+   "thumbnail": "frame-49.svg",
+   "license": "Original project artwork",
+   "file": "frame-49.svg"
+  },
+  {
+   "id": "frame-50",
+   "kind": "frame",
+   "category": 12,
+   "names": [
+    "Friendship · Garland",
+    "เพื่อน · พวงมาลัย"
+   ],
+   "keywords": [
+    "Friendship · Garland",
+    "เพื่อน · พวงมาลัย",
+    "Friendship",
+    "เพื่อน"
+   ],
+   "thumbnail": "frame-50.svg",
+   "license": "Original project artwork",
+   "file": "frame-50.svg"
+  },
+  {
+   "id": "frame-51",
+   "kind": "frame",
+   "category": 12,
+   "names": [
+    "Friendship · Cinema",
+    "เพื่อน · ฟิล์ม"
+   ],
+   "keywords": [
+    "Friendship · Cinema",
+    "เพื่อน · ฟิล์ม",
+    "Friendship",
+    "เพื่อน"
+   ],
+   "thumbnail": "frame-51.svg",
+   "license": "Original project artwork",
+   "file": "frame-51.svg"
+  },
+  {
+   "id": "paper-24",
+   "kind": "paper",
+   "category": 12,
+   "names": [
+    "Friendship · Waves",
+    "เพื่อน · คลื่น"
+   ],
+   "keywords": [
+    "Friendship · Waves",
+    "เพื่อน · คลื่น",
+    "Friendship",
+    "เพื่อน"
+   ],
+   "thumbnail": "paper-24.svg",
+   "license": "Original project artwork",
+   "file": "paper-24.svg"
+  },
+  {
+   "id": "style-24",
+   "kind": "style",
+   "category": 12,
+   "names": [
+    "Friendship album",
+    "เพื่อน อัลบั้ม"
+   ],
+   "keywords": [
+    "Friendship album",
+    "เพื่อน อัลบั้ม",
+    "Friendship",
+    "เพื่อน"
+   ],
+   "thumbnail": "style-24.webp",
+   "license": "Original project artwork",
+   "frame": 48,
+   "paper": 24,
+   "sticker": 180,
+   "layout": "grid",
+   "ink": "#4c7495",
+   "tone": "#d5e4f2",
+   "file": "style-24.svg"
+  },
+  {
+   "id": "paper-25",
+   "kind": "paper",
+   "category": 12,
+   "names": [
+    "Friendship · Diamond",
+    "เพื่อน · ข้าวหลามตัด"
+   ],
+   "keywords": [
+    "Friendship · Diamond",
+    "เพื่อน · ข้าวหลามตัด",
+    "Friendship",
+    "เพื่อน"
+   ],
+   "thumbnail": "paper-25.svg",
+   "license": "Original project artwork",
+   "file": "paper-25.svg"
+  },
+  {
+   "id": "style-25",
+   "kind": "style",
+   "category": 12,
+   "names": [
+    "Friendship diary",
+    "เพื่อน ไดอารี"
+   ],
+   "keywords": [
+    "Friendship diary",
+    "เพื่อน ไดอารี",
+    "Friendship",
+    "เพื่อน"
+   ],
+   "thumbnail": "style-25.webp",
+   "license": "Original project artwork",
+   "frame": 49,
+   "paper": 25,
+   "sticker": 187,
+   "layout": "diary",
+   "ink": "#4c7495",
+   "tone": "#d5e4f2",
+   "file": "style-25.svg"
+  },
+  {
+   "id": "sticker-195",
+   "kind": "sticker",
+   "category": 13,
+   "names": [
+    "tree · Cutout",
+    "ต้นสน · ไดคัต"
+   ],
+   "keywords": [
+    "tree · Cutout",
+    "ต้นสน · ไดคัต",
+    "Seasonal",
+    "เทศกาล"
+   ],
+   "thumbnail": "sticker-195.svg",
+   "license": "Original project artwork",
+   "file": "sticker-195.svg"
+  },
+  {
+   "id": "sticker-196",
+   "kind": "sticker",
+   "category": 13,
+   "names": [
+    "tree · Seal",
+    "ต้นสน · ตราประทับ"
+   ],
+   "keywords": [
+    "tree · Seal",
+    "ต้นสน · ตราประทับ",
+    "Seasonal",
+    "เทศกาล"
+   ],
+   "thumbnail": "sticker-196.svg",
+   "license": "Original project artwork",
+   "file": "sticker-196.svg"
+  },
+  {
+   "id": "sticker-197",
+   "kind": "sticker",
+   "category": 13,
+   "names": [
+    "tree · Washi",
+    "ต้นสน · เทป"
+   ],
+   "keywords": [
+    "tree · Washi",
+    "ต้นสน · เทป",
+    "Seasonal",
+    "เทศกาล"
+   ],
+   "thumbnail": "sticker-197.svg",
+   "license": "Original project artwork",
+   "file": "sticker-197.svg"
+  },
+  {
+   "id": "sticker-198",
+   "kind": "sticker",
+   "category": 13,
+   "names": [
+    "tree · Postage",
+    "ต้นสน · แสตมป์"
+   ],
+   "keywords": [
+    "tree · Postage",
+    "ต้นสน · แสตมป์",
+    "Seasonal",
+    "เทศกาล"
+   ],
+   "thumbnail": "sticker-198.svg",
+   "license": "Original project artwork",
+   "file": "sticker-198.svg"
+  },
+  {
+   "id": "sticker-199",
+   "kind": "sticker",
+   "category": 13,
+   "names": [
+    "tree · Duo",
+    "ต้นสน · คู่"
+   ],
+   "keywords": [
+    "tree · Duo",
+    "ต้นสน · คู่",
+    "Seasonal",
+    "เทศกาล"
+   ],
+   "thumbnail": "sticker-199.svg",
+   "license": "Original project artwork",
+   "file": "sticker-199.svg"
+  },
+  {
+   "id": "sticker-200",
+   "kind": "sticker",
+   "category": 13,
+   "names": [
+    "snow · Cutout",
+    "เกล็ดหิมะ · ไดคัต"
+   ],
+   "keywords": [
+    "snow · Cutout",
+    "เกล็ดหิมะ · ไดคัต",
+    "Seasonal",
+    "เทศกาล"
+   ],
+   "thumbnail": "sticker-200.svg",
+   "license": "Original project artwork",
+   "file": "sticker-200.svg"
+  },
+  {
+   "id": "sticker-201",
+   "kind": "sticker",
+   "category": 13,
+   "names": [
+    "snow · Seal",
+    "เกล็ดหิมะ · ตราประทับ"
+   ],
+   "keywords": [
+    "snow · Seal",
+    "เกล็ดหิมะ · ตราประทับ",
+    "Seasonal",
+    "เทศกาล"
+   ],
+   "thumbnail": "sticker-201.svg",
+   "license": "Original project artwork",
+   "file": "sticker-201.svg"
+  },
+  {
+   "id": "sticker-202",
+   "kind": "sticker",
+   "category": 13,
+   "names": [
+    "snow · Washi",
+    "เกล็ดหิมะ · เทป"
+   ],
+   "keywords": [
+    "snow · Washi",
+    "เกล็ดหิมะ · เทป",
+    "Seasonal",
+    "เทศกาล"
+   ],
+   "thumbnail": "sticker-202.svg",
+   "license": "Original project artwork",
+   "file": "sticker-202.svg"
+  },
+  {
+   "id": "sticker-203",
+   "kind": "sticker",
+   "category": 13,
+   "names": [
+    "snow · Postage",
+    "เกล็ดหิมะ · แสตมป์"
+   ],
+   "keywords": [
+    "snow · Postage",
+    "เกล็ดหิมะ · แสตมป์",
+    "Seasonal",
+    "เทศกาล"
+   ],
+   "thumbnail": "sticker-203.svg",
+   "license": "Original project artwork",
+   "file": "sticker-203.svg"
+  },
+  {
+   "id": "sticker-204",
+   "kind": "sticker",
+   "category": 13,
+   "names": [
+    "snow · Duo",
+    "เกล็ดหิมะ · คู่"
+   ],
+   "keywords": [
+    "snow · Duo",
+    "เกล็ดหิมะ · คู่",
+    "Seasonal",
+    "เทศกาล"
+   ],
+   "thumbnail": "sticker-204.svg",
+   "license": "Original project artwork",
+   "file": "sticker-204.svg"
+  },
+  {
+   "id": "sticker-205",
+   "kind": "sticker",
+   "category": 13,
+   "names": [
+    "mitten · Cutout",
+    "ถุงมือ · ไดคัต"
+   ],
+   "keywords": [
+    "mitten · Cutout",
+    "ถุงมือ · ไดคัต",
+    "Seasonal",
+    "เทศกาล"
+   ],
+   "thumbnail": "sticker-205.svg",
+   "license": "Original project artwork",
+   "file": "sticker-205.svg"
+  },
+  {
+   "id": "sticker-206",
+   "kind": "sticker",
+   "category": 13,
+   "names": [
+    "mitten · Seal",
+    "ถุงมือ · ตราประทับ"
+   ],
+   "keywords": [
+    "mitten · Seal",
+    "ถุงมือ · ตราประทับ",
+    "Seasonal",
+    "เทศกาล"
+   ],
+   "thumbnail": "sticker-206.svg",
+   "license": "Original project artwork",
+   "file": "sticker-206.svg"
+  },
+  {
+   "id": "sticker-207",
+   "kind": "sticker",
+   "category": 13,
+   "names": [
+    "mitten · Washi",
+    "ถุงมือ · เทป"
+   ],
+   "keywords": [
+    "mitten · Washi",
+    "ถุงมือ · เทป",
+    "Seasonal",
+    "เทศกาล"
+   ],
+   "thumbnail": "sticker-207.svg",
+   "license": "Original project artwork",
+   "file": "sticker-207.svg"
+  },
+  {
+   "id": "sticker-208",
+   "kind": "sticker",
+   "category": 13,
+   "names": [
+    "mitten · Postage",
+    "ถุงมือ · แสตมป์"
+   ],
+   "keywords": [
+    "mitten · Postage",
+    "ถุงมือ · แสตมป์",
+    "Seasonal",
+    "เทศกาล"
+   ],
+   "thumbnail": "sticker-208.svg",
+   "license": "Original project artwork",
+   "file": "sticker-208.svg"
+  },
+  {
+   "id": "sticker-209",
+   "kind": "sticker",
+   "category": 13,
+   "names": [
+    "mitten · Duo",
+    "ถุงมือ · คู่"
+   ],
+   "keywords": [
+    "mitten · Duo",
+    "ถุงมือ · คู่",
+    "Seasonal",
+    "เทศกาล"
+   ],
+   "thumbnail": "sticker-209.svg",
+   "license": "Original project artwork",
+   "file": "sticker-209.svg"
+  },
+  {
+   "id": "frame-52",
+   "kind": "frame",
+   "category": 13,
+   "names": [
+    "Seasonal · Gilt",
+    "เทศกาล · เส้นคู่"
+   ],
+   "keywords": [
+    "Seasonal · Gilt",
+    "เทศกาล · เส้นคู่",
+    "Seasonal",
+    "เทศกาล"
+   ],
+   "thumbnail": "frame-52.svg",
+   "license": "Original project artwork",
+   "file": "frame-52.svg"
+  },
+  {
+   "id": "frame-53",
+   "kind": "frame",
+   "category": 13,
+   "names": [
+    "Seasonal · Pearls",
+    "เทศกาล · ไข่มุก"
+   ],
+   "keywords": [
+    "Seasonal · Pearls",
+    "เทศกาล · ไข่มุก",
+    "Seasonal",
+    "เทศกาล"
+   ],
+   "thumbnail": "frame-53.svg",
+   "license": "Original project artwork",
+   "file": "frame-53.svg"
+  },
+  {
+   "id": "frame-54",
+   "kind": "frame",
+   "category": 13,
+   "names": [
+    "Seasonal · Garland",
+    "เทศกาล · พวงมาลัย"
+   ],
+   "keywords": [
+    "Seasonal · Garland",
+    "เทศกาล · พวงมาลัย",
+    "Seasonal",
+    "เทศกาล"
+   ],
+   "thumbnail": "frame-54.svg",
+   "license": "Original project artwork",
+   "file": "frame-54.svg"
+  },
+  {
+   "id": "frame-55",
+   "kind": "frame",
+   "category": 13,
+   "names": [
+    "Seasonal · Cinema",
+    "เทศกาล · ฟิล์ม"
+   ],
+   "keywords": [
+    "Seasonal · Cinema",
+    "เทศกาล · ฟิล์ม",
+    "Seasonal",
+    "เทศกาล"
+   ],
+   "thumbnail": "frame-55.svg",
+   "license": "Original project artwork",
+   "file": "frame-55.svg"
+  },
+  {
+   "id": "paper-26",
+   "kind": "paper",
+   "category": 13,
+   "names": [
+    "Seasonal · Check",
+    "เทศกาล · หมากรุก"
+   ],
+   "keywords": [
+    "Seasonal · Check",
+    "เทศกาล · หมากรุก",
+    "Seasonal",
+    "เทศกาล"
+   ],
+   "thumbnail": "paper-26.svg",
+   "license": "Original project artwork",
+   "file": "paper-26.svg"
+  },
+  {
+   "id": "style-26",
+   "kind": "style",
+   "category": 13,
+   "names": [
+    "Seasonal album",
+    "เทศกาล อัลบั้ม"
+   ],
+   "keywords": [
+    "Seasonal album",
+    "เทศกาล อัลบั้ม",
+    "Seasonal",
+    "เทศกาล"
+   ],
+   "thumbnail": "style-26.webp",
+   "license": "Original project artwork",
+   "frame": 53,
+   "paper": 26,
+   "sticker": 195,
+   "layout": "duet",
+   "ink": "#397261",
+   "tone": "#dae7df",
+   "file": "style-26.svg"
+  },
+  {
+   "id": "paper-27",
+   "kind": "paper",
+   "category": 13,
+   "names": [
+    "Seasonal · Gingham",
+    "เทศกาล · ลายตาราง"
+   ],
+   "keywords": [
+    "Seasonal · Gingham",
+    "เทศกาล · ลายตาราง",
+    "Seasonal",
+    "เทศกาล"
+   ],
+   "thumbnail": "paper-27.svg",
+   "license": "Original project artwork",
+   "file": "paper-27.svg"
+  },
+  {
+   "id": "style-27",
+   "kind": "style",
+   "category": 13,
+   "names": [
+    "Seasonal diary",
+    "เทศกาล ไดอารี"
+   ],
+   "keywords": [
+    "Seasonal diary",
+    "เทศกาล ไดอารี",
+    "Seasonal",
+    "เทศกาล"
+   ],
+   "thumbnail": "style-27.webp",
+   "license": "Original project artwork",
+   "frame": 54,
+   "paper": 27,
+   "sticker": 202,
+   "layout": "cascade",
+   "ink": "#397261",
+   "tone": "#dae7df",
+   "file": "style-27.svg"
+  },
+  {
+   "id": "sticker-210",
+   "kind": "sticker",
+   "category": 14,
+   "names": [
+    "peach · Cutout",
+    "พีช · ไดคัต"
+   ],
+   "keywords": [
+    "peach · Cutout",
+    "พีช · ไดคัต",
+    "Picnic",
+    "ปิกนิก"
+   ],
+   "thumbnail": "sticker-210.svg",
+   "license": "Original project artwork",
+   "file": "sticker-210.svg"
+  },
+  {
+   "id": "sticker-211",
+   "kind": "sticker",
+   "category": 14,
+   "names": [
+    "peach · Seal",
+    "พีช · ตราประทับ"
+   ],
+   "keywords": [
+    "peach · Seal",
+    "พีช · ตราประทับ",
+    "Picnic",
+    "ปิกนิก"
+   ],
+   "thumbnail": "sticker-211.svg",
+   "license": "Original project artwork",
+   "file": "sticker-211.svg"
+  },
+  {
+   "id": "sticker-212",
+   "kind": "sticker",
+   "category": 14,
+   "names": [
+    "peach · Washi",
+    "พีช · เทป"
+   ],
+   "keywords": [
+    "peach · Washi",
+    "พีช · เทป",
+    "Picnic",
+    "ปิกนิก"
+   ],
+   "thumbnail": "sticker-212.svg",
+   "license": "Original project artwork",
+   "file": "sticker-212.svg"
+  },
+  {
+   "id": "sticker-213",
+   "kind": "sticker",
+   "category": 14,
+   "names": [
+    "peach · Postage",
+    "พีช · แสตมป์"
+   ],
+   "keywords": [
+    "peach · Postage",
+    "พีช · แสตมป์",
+    "Picnic",
+    "ปิกนิก"
+   ],
+   "thumbnail": "sticker-213.svg",
+   "license": "Original project artwork",
+   "file": "sticker-213.svg"
+  },
+  {
+   "id": "sticker-214",
+   "kind": "sticker",
+   "category": 14,
+   "names": [
+    "peach · Duo",
+    "พีช · คู่"
+   ],
+   "keywords": [
+    "peach · Duo",
+    "พีช · คู่",
+    "Picnic",
+    "ปิกนิก"
+   ],
+   "thumbnail": "sticker-214.svg",
+   "license": "Original project artwork",
+   "file": "sticker-214.svg"
+  },
+  {
+   "id": "sticker-215",
+   "kind": "sticker",
+   "category": 14,
+   "names": [
+    "bread · Cutout",
+    "ขนมปัง · ไดคัต"
+   ],
+   "keywords": [
+    "bread · Cutout",
+    "ขนมปัง · ไดคัต",
+    "Picnic",
+    "ปิกนิก"
+   ],
+   "thumbnail": "sticker-215.svg",
+   "license": "Original project artwork",
+   "file": "sticker-215.svg"
+  },
+  {
+   "id": "sticker-216",
+   "kind": "sticker",
+   "category": 14,
+   "names": [
+    "bread · Seal",
+    "ขนมปัง · ตราประทับ"
+   ],
+   "keywords": [
+    "bread · Seal",
+    "ขนมปัง · ตราประทับ",
+    "Picnic",
+    "ปิกนิก"
+   ],
+   "thumbnail": "sticker-216.svg",
+   "license": "Original project artwork",
+   "file": "sticker-216.svg"
+  },
+  {
+   "id": "sticker-217",
+   "kind": "sticker",
+   "category": 14,
+   "names": [
+    "bread · Washi",
+    "ขนมปัง · เทป"
+   ],
+   "keywords": [
+    "bread · Washi",
+    "ขนมปัง · เทป",
+    "Picnic",
+    "ปิกนิก"
+   ],
+   "thumbnail": "sticker-217.svg",
+   "license": "Original project artwork",
+   "file": "sticker-217.svg"
+  },
+  {
+   "id": "sticker-218",
+   "kind": "sticker",
+   "category": 14,
+   "names": [
+    "bread · Postage",
+    "ขนมปัง · แสตมป์"
+   ],
+   "keywords": [
+    "bread · Postage",
+    "ขนมปัง · แสตมป์",
+    "Picnic",
+    "ปิกนิก"
+   ],
+   "thumbnail": "sticker-218.svg",
+   "license": "Original project artwork",
+   "file": "sticker-218.svg"
+  },
+  {
+   "id": "sticker-219",
+   "kind": "sticker",
+   "category": 14,
+   "names": [
+    "bread · Duo",
+    "ขนมปัง · คู่"
+   ],
+   "keywords": [
+    "bread · Duo",
+    "ขนมปัง · คู่",
+    "Picnic",
+    "ปิกนิก"
+   ],
+   "thumbnail": "sticker-219.svg",
+   "license": "Original project artwork",
+   "file": "sticker-219.svg"
+  },
+  {
+   "id": "sticker-220",
+   "kind": "sticker",
+   "category": 14,
+   "names": [
+    "berry · Cutout",
+    "สตรอว์เบอร์รี · ไดคัต"
+   ],
+   "keywords": [
+    "berry · Cutout",
+    "สตรอว์เบอร์รี · ไดคัต",
+    "Picnic",
+    "ปิกนิก"
+   ],
+   "thumbnail": "sticker-220.svg",
+   "license": "Original project artwork",
+   "file": "sticker-220.svg"
+  },
+  {
+   "id": "sticker-221",
+   "kind": "sticker",
+   "category": 14,
+   "names": [
+    "berry · Seal",
+    "สตรอว์เบอร์รี · ตราประทับ"
+   ],
+   "keywords": [
+    "berry · Seal",
+    "สตรอว์เบอร์รี · ตราประทับ",
+    "Picnic",
+    "ปิกนิก"
+   ],
+   "thumbnail": "sticker-221.svg",
+   "license": "Original project artwork",
+   "file": "sticker-221.svg"
+  },
+  {
+   "id": "sticker-222",
+   "kind": "sticker",
+   "category": 14,
+   "names": [
+    "berry · Washi",
+    "สตรอว์เบอร์รี · เทป"
+   ],
+   "keywords": [
+    "berry · Washi",
+    "สตรอว์เบอร์รี · เทป",
+    "Picnic",
+    "ปิกนิก"
+   ],
+   "thumbnail": "sticker-222.svg",
+   "license": "Original project artwork",
+   "file": "sticker-222.svg"
+  },
+  {
+   "id": "sticker-223",
+   "kind": "sticker",
+   "category": 14,
+   "names": [
+    "berry · Postage",
+    "สตรอว์เบอร์รี · แสตมป์"
+   ],
+   "keywords": [
+    "berry · Postage",
+    "สตรอว์เบอร์รี · แสตมป์",
+    "Picnic",
+    "ปิกนิก"
+   ],
+   "thumbnail": "sticker-223.svg",
+   "license": "Original project artwork",
+   "file": "sticker-223.svg"
+  },
+  {
+   "id": "sticker-224",
+   "kind": "sticker",
+   "category": 14,
+   "names": [
+    "berry · Duo",
+    "สตรอว์เบอร์รี · คู่"
+   ],
+   "keywords": [
+    "berry · Duo",
+    "สตรอว์เบอร์รี · คู่",
+    "Picnic",
+    "ปิกนิก"
+   ],
+   "thumbnail": "sticker-224.svg",
+   "license": "Original project artwork",
+   "file": "sticker-224.svg"
+  },
+  {
+   "id": "frame-56",
+   "kind": "frame",
+   "category": 14,
+   "names": [
+    "Picnic · Gilt",
+    "ปิกนิก · เส้นคู่"
+   ],
+   "keywords": [
+    "Picnic · Gilt",
+    "ปิกนิก · เส้นคู่",
+    "Picnic",
+    "ปิกนิก"
+   ],
+   "thumbnail": "frame-56.svg",
+   "license": "Original project artwork",
+   "file": "frame-56.svg"
+  },
+  {
+   "id": "frame-57",
+   "kind": "frame",
+   "category": 14,
+   "names": [
+    "Picnic · Pearls",
+    "ปิกนิก · ไข่มุก"
+   ],
+   "keywords": [
+    "Picnic · Pearls",
+    "ปิกนิก · ไข่มุก",
+    "Picnic",
+    "ปิกนิก"
+   ],
+   "thumbnail": "frame-57.svg",
+   "license": "Original project artwork",
+   "file": "frame-57.svg"
+  },
+  {
+   "id": "frame-58",
+   "kind": "frame",
+   "category": 14,
+   "names": [
+    "Picnic · Garland",
+    "ปิกนิก · พวงมาลัย"
+   ],
+   "keywords": [
+    "Picnic · Garland",
+    "ปิกนิก · พวงมาลัย",
+    "Picnic",
+    "ปิกนิก"
+   ],
+   "thumbnail": "frame-58.svg",
+   "license": "Original project artwork",
+   "file": "frame-58.svg"
+  },
+  {
+   "id": "frame-59",
+   "kind": "frame",
+   "category": 14,
+   "names": [
+    "Picnic · Cinema",
+    "ปิกนิก · ฟิล์ม"
+   ],
+   "keywords": [
+    "Picnic · Cinema",
+    "ปิกนิก · ฟิล์ม",
+    "Picnic",
+    "ปิกนิก"
+   ],
+   "thumbnail": "frame-59.svg",
+   "license": "Original project artwork",
+   "file": "frame-59.svg"
+  },
+  {
+   "id": "paper-28",
+   "kind": "paper",
+   "category": 14,
+   "names": [
+    "Picnic · Paper",
+    "ปิกนิก · เนื้อกระดาษ"
+   ],
+   "keywords": [
+    "Picnic · Paper",
+    "ปิกนิก · เนื้อกระดาษ",
+    "Picnic",
+    "ปิกนิก"
+   ],
+   "thumbnail": "paper-28.svg",
+   "license": "Original project artwork",
+   "file": "paper-28.svg"
+  },
+  {
+   "id": "style-28",
+   "kind": "style",
+   "category": 14,
+   "names": [
+    "Picnic album",
+    "ปิกนิก อัลบั้ม"
+   ],
+   "keywords": [
+    "Picnic album",
+    "ปิกนิก อัลบั้ม",
+    "Picnic",
+    "ปิกนิก"
+   ],
+   "thumbnail": "style-28.webp",
+   "license": "Original project artwork",
+   "frame": 58,
+   "paper": 28,
+   "sticker": 210,
+   "layout": "grid",
+   "ink": "#ab5841",
+   "tone": "#f9d8bb",
+   "file": "style-28.svg"
+  },
+  {
+   "id": "paper-29",
+   "kind": "paper",
+   "category": 14,
+   "names": [
+    "Picnic · Dots",
+    "ปิกนิก · จุด"
+   ],
+   "keywords": [
+    "Picnic · Dots",
+    "ปิกนิก · จุด",
+    "Picnic",
+    "ปิกนิก"
+   ],
+   "thumbnail": "paper-29.svg",
+   "license": "Original project artwork",
+   "file": "paper-29.svg"
+  },
+  {
+   "id": "style-29",
+   "kind": "style",
+   "category": 14,
+   "names": [
+    "Picnic diary",
+    "ปิกนิก ไดอารี"
+   ],
+   "keywords": [
+    "Picnic diary",
+    "ปิกนิก ไดอารี",
+    "Picnic",
+    "ปิกนิก"
+   ],
+   "thumbnail": "style-29.webp",
+   "license": "Original project artwork",
+   "frame": 59,
+   "paper": 29,
+   "sticker": 217,
+   "layout": "diary",
+   "ink": "#ab5841",
+   "tone": "#f9d8bb",
+   "file": "style-29.svg"
+  }
+ ],
+ "filters": [
+  {
+   "id": "Original",
+   "thumbnail": "filter-Original.webp",
+   "keywords": [
+    "Original",
+    "ต้นฉบับ"
+   ],
+   "category": "filters",
+   "license": "Original project treatment"
+  },
+  {
+   "id": "Mono",
+   "thumbnail": "filter-Mono.webp",
+   "keywords": [
+    "Mono",
+    "ขาวดำ"
+   ],
+   "category": "filters",
+   "license": "Original project treatment"
+  },
+  {
+   "id": "Vintage",
+   "thumbnail": "filter-Vintage.webp",
+   "keywords": [
+    "Vintage",
+    "วินเทจ"
+   ],
+   "category": "filters",
+   "license": "Original project treatment"
+  },
+  {
+   "id": "Pop",
+   "thumbnail": "filter-Pop.webp",
+   "keywords": [
+    "Pop",
+    "สีสด"
+   ],
+   "category": "filters",
+   "license": "Original project treatment"
+  },
+  {
+   "id": "Rosewood",
+   "thumbnail": "filter-Rosewood.webp",
+   "keywords": [
+    "Rosewood",
+    "ไม้กุหลาบ"
+   ],
+   "category": "filters",
+   "license": "Original project treatment",
+   "adjustments": {
+    "contrast": 17,
+    "temperature": 15,
+    "tint": 19,
+    "shadows": -12,
+    "fade": 14
+   }
+  },
+  {
+   "id": "Blush",
+   "thumbnail": "filter-Blush.webp",
+   "keywords": [
+    "Blush",
+    "ชมพูระเรื่อ"
+   ],
+   "category": "filters",
+   "license": "Original project treatment",
+   "adjustments": {
+    "tint": 18,
+    "temperature": 10,
+    "fade": 13
+   }
+  },
+  {
+   "id": "Honey",
+   "thumbnail": "filter-Honey.webp",
+   "keywords": [
+    "Honey",
+    "น้ำผึ้ง"
+   ],
+   "category": "filters",
+   "license": "Original project treatment",
+   "adjustments": {
+    "temperature": 32,
+    "saturation": 18,
+    "shadows": 14
+   }
+  },
+  {
+   "id": "Milk",
+   "thumbnail": "filter-Milk.webp",
+   "keywords": [
+    "Milk",
+    "น้ำนม"
+   ],
+   "category": "filters",
+   "license": "Original project treatment",
+   "adjustments": {
+    "exposure": 12,
+    "contrast": -20,
+    "saturation": -20
+   }
+  },
+  {
+   "id": "Jade",
+   "thumbnail": "filter-Jade.webp",
+   "keywords": [
+    "Jade",
+    "หยก"
+   ],
+   "category": "filters",
+   "license": "Original project treatment",
+   "adjustments": {
+    "tint": -24,
+    "temperature": -10,
+    "fade": 8
+   }
+  },
+  {
+   "id": "Dusk",
+   "thumbnail": "filter-Dusk.webp",
+   "keywords": [
+    "Dusk",
+    "พลบค่ำ"
+   ],
+   "category": "filters",
+   "license": "Original project treatment",
+   "adjustments": {
+    "temperature": -22,
+    "tint": 17,
+    "exposure": -12
+   }
+  },
+  {
+   "id": "Noir",
+   "thumbnail": "filter-Noir.webp",
+   "keywords": [
+    "Noir",
+    "นัวร์"
+   ],
+   "category": "filters",
+   "license": "Original project treatment",
+   "adjustments": {
+    "saturation": -100,
+    "contrast": 38,
+    "vignette": 40
+   }
+  },
+  {
+   "id": "Silver",
+   "thumbnail": "filter-Silver.webp",
+   "keywords": [
+    "Silver",
+    "เงิน"
+   ],
+   "category": "filters",
+   "license": "Original project treatment",
+   "adjustments": {
+    "saturation": -100,
+    "grain": 24,
+    "shadows": 27,
+    "fade": 12
+   }
+  },
+  {
+   "id": "Cinema",
+   "thumbnail": "filter-Cinema.webp",
+   "keywords": [
+    "Cinema",
+    "ภาพยนตร์"
+   ],
+   "category": "filters",
+   "license": "Original project treatment",
+   "adjustments": {
+    "contrast": 30,
+    "temperature": -19,
+    "highlights": -22,
+    "vignette": 35
+   }
+  },
+  {
+   "id": "Pastel",
+   "thumbnail": "filter-Pastel.webp",
+   "keywords": [
+    "Pastel",
+    "พาสเทล"
+   ],
+   "category": "filters",
+   "license": "Original project treatment",
+   "adjustments": {
+    "saturation": -28,
+    "fade": 20,
+    "brightness": 13
+   }
+  },
+  {
+   "id": "Amber",
+   "thumbnail": "filter-Amber.webp",
+   "keywords": [
+    "Amber",
+    "อำพัน"
+   ],
+   "category": "filters",
+   "license": "Original project treatment",
+   "adjustments": {
+    "temperature": 47,
+    "grain": 28,
+    "contrast": 14
+   }
+  },
+  {
+   "id": "Mist",
+   "thumbnail": "filter-Mist.webp",
+   "keywords": [
+    "Mist",
+    "หมอก"
+   ],
+   "category": "filters",
+   "license": "Original project treatment",
+   "adjustments": {
+    "bloom": 42,
+    "fade": 19,
+    "temperature": -10
+   }
+  },
+  {
+   "id": "Velvet",
+   "thumbnail": "filter-Velvet.webp",
+   "keywords": [
+    "Velvet",
+    "กำมะหยี่"
+   ],
+   "category": "filters",
+   "license": "Original project treatment",
+   "adjustments": {
+    "shadows": -30,
+    "tint": 16,
+    "saturation": 10
+   }
+  },
+  {
+   "id": "Apricot",
+   "thumbnail": "filter-Apricot.webp",
+   "keywords": [
+    "Apricot",
+    "แอปริคอต"
+   ],
+   "category": "filters",
+   "license": "Original project treatment",
+   "adjustments": {
+    "temperature": 21,
+    "tint": 12,
+    "brightness": 12
+   }
+  },
+  {
+   "id": "Frost",
+   "thumbnail": "filter-Frost.webp",
+   "keywords": [
+    "Frost",
+    "เกล็ดน้ำแข็ง"
+   ],
+   "category": "filters",
+   "license": "Original project treatment",
+   "adjustments": {
+    "temperature": -36,
+    "highlights": 12,
+    "contrast": -12
+   }
+  },
+  {
+   "id": "Linen",
+   "thumbnail": "filter-Linen.webp",
+   "keywords": [
+    "Linen",
+    "ลินิน"
+   ],
+   "category": "filters",
+   "license": "Original project treatment",
+   "adjustments": {
+    "saturation": -36,
+    "temperature": 14,
+    "grain": 18
+   }
+  },
+  {
+   "id": "Flash",
+   "thumbnail": "filter-Flash.webp",
+   "keywords": [
+    "Flash",
+    "แฟลช"
+   ],
+   "category": "filters",
+   "license": "Original project treatment",
+   "adjustments": {
+    "exposure": 15,
+    "contrast": 28,
+    "vignette": 25
+   }
+  }
+ ]
+}

@@ -1,0 +1,41 @@
+{
+  "name": "rooprao.",
+  "short_name": "rooprao.",
+  "description": "little moments, forever ours. · ทุกช่วงเวลา เป็นความทรงจำของเรา",
+  "display": "standalone",
+  "start_url": "./",
+  "scope": "./",
+  "background_color": "#FCFAF8",
+  "theme_color": "#794554",
+  "icons": [
+    {
+      "src": "assets/brand/any-192.png",
+      "type": "image/png",
+      "sizes": "192x192",
+      "purpose": "any"
+    },
+    {
+      "src": "assets/brand/maskable-192.png",
+      "type": "image/png",
+      "sizes": "192x192",
+      "purpose": "maskable"
+    },
+    {
+      "src": "assets/brand/any-512.png",
+      "type": "image/png",
+      "sizes": "512x512",
+      "purpose": "any"
+    },
+    {
+      "src": "assets/brand/maskable-512.png",
+      "type": "image/png",
+      "sizes": "512x512",
+      "purpose": "maskable"
+    },
+    {
+      "src": "icon.svg",
+      "type": "image/svg+xml",
+      "sizes": "any"
+    }
+  ]
+}
