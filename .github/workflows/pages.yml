@@ -20,7 +20,7 @@ jobs:
       - name: Stage website
         run: |
           mkdir site
-          cp -r assets licenses index.html 404.html icon.svg manifest.webmanifest sw.js site/
+          cp -r assets licenses index.html online.html 404.html icon.svg manifest.webmanifest sw.js site/
       - uses: actions/upload-pages-artifact@v3
         with:
           path: site
